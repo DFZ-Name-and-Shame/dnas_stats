@@ -1,0 +1,2278 @@
+For 2027/01/01 575510513 BGP UPDATES were parsed. 574939573 UPDATES contained prefix advertisements. 17095011 UPDATES contained prefix withdraws.
+
+Prefixes with most bogon origin ASNs per prefix: 2033 prefix(es) had 1 bogon origin ASNs.
+Prefix 2a0d:3dc1:2::/48 from origin ASN(s) AS23456
+Prefix 240a:a55d::/32 from origin ASN(s) AS23456
+Prefix 2a14:7583:f302::/48 from origin ASN(s) AS23456
+Prefix 240d:c010:78::/48 from origin ASN(s) AS23456
+Prefix 240a:abe0::/32 from origin ASN(s) AS23456
+Prefix 2602:81a:1001::/48 from origin ASN(s) AS23456
+Prefix 2804:6338::/32 from origin ASN(s) AS23456
+Prefix 103.132.140.0/24 from origin ASN(s) AS23456
+Prefix 2402:50e0::/32 from origin ASN(s) AS23456
+Prefix 173.82.129.0/24 from origin ASN(s) AS23456
+Prefix 240a:a66c::/32 from origin ASN(s) AS23456
+Prefix 240a:a628::/32 from origin ASN(s) AS23456
+Prefix 240a:a2ed::/32 from origin ASN(s) AS23456
+Prefix 240a:a60f::/32 from origin ASN(s) AS23456
+Prefix 2804:5400::/32 from origin ASN(s) AS23456
+Prefix 2001:678:24::/48 from origin ASN(s) AS23456
+Prefix 2001:3786:ebeb::/48 from origin ASN(s) AS23456
+Prefix 2a0f:6284:703::/48 from origin ASN(s) AS23456
+Prefix 2a0d:d905::/32 from origin ASN(s) AS23456
+Prefix 2602:f765:e00::/40 from origin ASN(s) AS23456
+Prefix 2602:fb09::/48 from origin ASN(s) AS23456
+Prefix 2602:f86e:c04::/48 from origin ASN(s) AS23456
+Prefix 240a:ab52::/32 from origin ASN(s) AS23456
+Prefix 240a:a297::/32 from origin ASN(s) AS23456
+Prefix 2a0d:2682:8000::/40 from origin ASN(s) AS23456
+Prefix 2401:af20:dfdd::/48 from origin ASN(s) AS23456
+Prefix 2a12:3fc2:dfdd::/48 from origin ASN(s) AS23456
+Prefix 240a:a560::/32 from origin ASN(s) AS23456
+Prefix 2a05:541:152::/48 from origin ASN(s) AS23456
+Prefix 2a12:cb41:805::/48 from origin ASN(s) AS23456
+Prefix 2602:f700:13::/48 from origin ASN(s) AS23456
+Prefix 2400:52e0:1e11::/48 from origin ASN(s) AS23456
+Prefix 2405:cbc0:e000::/35 from origin ASN(s) AS23456
+Prefix 2405:cbc0:c000::/35 from origin ASN(s) AS23456
+Prefix 2405:cbc0:a000::/35 from origin ASN(s) AS23456
+Prefix 2405:cbc0:8000::/35 from origin ASN(s) AS23456
+Prefix 2405:cbc0:6000::/35 from origin ASN(s) AS23456
+Prefix 2405:cbc0:4000::/35 from origin ASN(s) AS23456
+Prefix 2405:cbc0:2000::/35 from origin ASN(s) AS23456
+Prefix 2405:cbc0::/35 from origin ASN(s) AS23456
+Prefix 2a14:7583:f309::/48 from origin ASN(s) AS23456
+Prefix 2a09:b280:ffbe::/48 from origin ASN(s) AS23456
+Prefix 2a09:b280:1030::/48 from origin ASN(s) AS23456
+Prefix 2a14:6:10::/48 from origin ASN(s) AS23456
+Prefix 2804:1664::/32 from origin ASN(s) AS23456
+Prefix 2a14:67c1:d105::/48 from origin ASN(s) AS23456
+Prefix 2602:f700:10::/48 from origin ASN(s) AS23456
+Prefix 2602:f700:4::/48 from origin ASN(s) AS23456
+Prefix 2602:f700:e0::/43 from origin ASN(s) AS23456
+Prefix 2602:f700:11::/48 from origin ASN(s) AS23456
+Prefix 2602:f700:80::/42 from origin ASN(s) AS23456
+Prefix 2602:f700:6::/48 from origin ASN(s) AS23456
+Prefix 2602:f700:1::/48 from origin ASN(s) AS23456
+Prefix 240a:a699::/32 from origin ASN(s) AS23456
+Prefix 240a:aad6::/32 from origin ASN(s) AS23456
+Prefix 2a14:7583:f304::/48 from origin ASN(s) AS23456
+Prefix 2406:1640::/32 from origin ASN(s) AS23456
+Prefix 2001:3786:4848::/48 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1::/48 from origin ASN(s) AS23456
+Prefix 2602:fb2a:ff::/48 from origin ASN(s) AS23456
+Prefix 2a09:3f00:3c70::/48 from origin ASN(s) AS23456
+Prefix 2a09:3f00:3c74::/48 from origin ASN(s) AS23456
+Prefix 2404:5e40:7::/48 from origin ASN(s) AS23456
+Prefix 240a:abd4::/32 from origin ASN(s) AS23456
+Prefix 2401:9620::/32 from origin ASN(s) AS23456
+Prefix 2a0b:4e07:5118::/46 from origin ASN(s) AS23456
+Prefix 2a0b:4e07:5100::/40 from origin ASN(s) AS23456
+Prefix 2402:68a0::/32 from origin ASN(s) AS23456
+Prefix 2a0b:4e07:b38::/46 from origin ASN(s) AS23456
+Prefix 2602:81a:1002::/48 from origin ASN(s) AS23456
+Prefix 240a:a145::/32 from origin ASN(s) AS23456
+Prefix 2605:9cc0:3d4::/48 from origin ASN(s) AS23456
+Prefix 2a0f:b240:7c01::/48 from origin ASN(s) AS23456
+Prefix 2a0f:b240:7c00::/40 from origin ASN(s) AS23456
+Prefix 2a06:de05:60c9::/48 from origin ASN(s) AS23456
+Prefix 2a13:9500:223::/48 from origin ASN(s) AS23456
+Prefix 2a0c:9a40:e0f0::/48 from origin ASN(s) AS23456
+Prefix 240a:a084::/32 from origin ASN(s) AS23456
+Prefix 240a:aaef::/32 from origin ASN(s) AS23456
+Prefix 240a:aa09::/32 from origin ASN(s) AS23456
+Prefix 240a:a31c::/32 from origin ASN(s) AS23456
+Prefix 2a0c:b641:fd1::/48 from origin ASN(s) AS23456
+Prefix 2a0c:b641:fd0::/48 from origin ASN(s) AS23456
+Prefix 2001:678:148c::/48 from origin ASN(s) AS23456
+Prefix 240a:ab41::/32 from origin ASN(s) AS23456
+Prefix 2001:df5:ac80::/48 from origin ASN(s) AS23456
+Prefix 2a14:67c1:b588::/48 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:1::/48 from origin ASN(s) AS23456
+Prefix 240a:a412::/32 from origin ASN(s) AS23456
+Prefix 240a:a4eb::/32 from origin ASN(s) AS23456
+Prefix 240a:a19f::/32 from origin ASN(s) AS23456
+Prefix 240a:a255::/32 from origin ASN(s) AS23456
+Prefix 2a13:c8c4:fd7a::/48 from origin ASN(s) AS23456
+Prefix 240a:a7b4::/32 from origin ASN(s) AS23456
+Prefix 123.242.176.0/22 from origin ASN(s) AS66666
+Prefix 123.242.160.0/22 from origin ASN(s) AS66666
+Prefix 123.242.164.0/22 from origin ASN(s) AS66666
+Prefix 123.242.168.0/22 from origin ASN(s) AS66666
+Prefix 123.242.172.0/22 from origin ASN(s) AS66666
+Prefix 123.242.148.0/22 from origin ASN(s) AS66666
+Prefix 123.242.152.0/22 from origin ASN(s) AS66666
+Prefix 123.242.156.0/22 from origin ASN(s) AS66666
+Prefix 164.115.232.0/22 from origin ASN(s) AS66666
+Prefix 164.115.236.0/22 from origin ASN(s) AS66666
+Prefix 164.115.224.0/22 from origin ASN(s) AS66666
+Prefix 164.115.228.0/22 from origin ASN(s) AS66666
+Prefix 164.115.248.0/22 from origin ASN(s) AS66666
+Prefix 164.115.250.0/24 from origin ASN(s) AS66666
+Prefix 164.115.252.0/22 from origin ASN(s) AS66666
+Prefix 164.115.240.0/22 from origin ASN(s) AS66666
+Prefix 164.115.244.0/22 from origin ASN(s) AS66666
+Prefix 164.115.245.0/24 from origin ASN(s) AS66666
+Prefix 2a0f:7100::/32 from origin ASN(s) AS23456
+Prefix 123.242.188.0/22 from origin ASN(s) AS66666
+Prefix 164.115.224.0/19 from origin ASN(s) AS66666
+Prefix 2001:67c:fd0::/48 from origin ASN(s) AS23456
+Prefix 240a:a323::/32 from origin ASN(s) AS23456
+Prefix 2a13:c8c3:e802::/48 from origin ASN(s) AS23456
+Prefix 2620:6e:a000::/48 from origin ASN(s) AS23456
+Prefix 2620:6e:a008::/48 from origin ASN(s) AS23456
+Prefix 240a:a1c7::/32 from origin ASN(s) AS23456
+Prefix 2a14:3140::/29 from origin ASN(s) AS23456
+Prefix 2a0d:12c0:f001::/48 from origin ASN(s) AS23456
+Prefix 240a:a397::/32 from origin ASN(s) AS23456
+Prefix 123.242.180.0/22 from origin ASN(s) AS66666
+Prefix 123.242.184.0/22 from origin ASN(s) AS66666
+Prefix 240a:abb0::/32 from origin ASN(s) AS23456
+Prefix 240a:a3f8::/32 from origin ASN(s) AS23456
+Prefix 240a:a4ae::/32 from origin ASN(s) AS23456
+Prefix 240a:abc0::/32 from origin ASN(s) AS23456
+Prefix 240a:a1ca::/32 from origin ASN(s) AS23456
+Prefix 240a:a79c::/32 from origin ASN(s) AS23456
+Prefix 240a:a4ed::/32 from origin ASN(s) AS23456
+Prefix 240a:ab60::/32 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:3::/48 from origin ASN(s) AS23456
+Prefix 240a:a488::/32 from origin ASN(s) AS23456
+Prefix 240a:a653::/32 from origin ASN(s) AS23456
+Prefix 240a:abdc::/32 from origin ASN(s) AS23456
+Prefix 240a:a017::/32 from origin ASN(s) AS23456
+Prefix 2400:5a20:6::/47 from origin ASN(s) AS23456
+Prefix 240a:a0a8::/32 from origin ASN(s) AS23456
+Prefix 2a01:e140:a::/48 from origin ASN(s) AS23456
+Prefix 240a:ab63::/32 from origin ASN(s) AS23456
+Prefix 2a06:a005:2b91::/48 from origin ASN(s) AS23456
+Prefix 2a14:67c3:101::/48 from origin ASN(s) AS23456
+Prefix 240a:a168::/32 from origin ASN(s) AS23456
+Prefix 2a0c:e645::/32 from origin ASN(s) AS23456
+Prefix 2a0c:e644::/32 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:4::/48 from origin ASN(s) AS23456
+Prefix 2a14:7583:efe0::/48 from origin ASN(s) AS23456
+Prefix 2a0f:6280:1131::/48 from origin ASN(s) AS23456
+Prefix 2a0f:6280:1130::/48 from origin ASN(s) AS23456
+Prefix 2401:2ce0::/32 from origin ASN(s) AS23456
+Prefix 2400:e480:2::/48 from origin ASN(s) AS23456
+Prefix 2400:e480::/32 from origin ASN(s) AS23456
+Prefix 2400:e480:1::/48 from origin ASN(s) AS23456
+Prefix 2a0e:8f02:f00d::/48 from origin ASN(s) AS23456
+Prefix 2a03:b8c0:18::/48 from origin ASN(s) AS23456
+Prefix 2401:bf60:4fff::/48 from origin ASN(s) AS23456
+Prefix 2402:71e0::/40 from origin ASN(s) AS23456
+Prefix 2001:b000:571::/48 from origin ASN(s) AS23456
+Prefix 2001:b000:570::/48 from origin ASN(s) AS23456
+Prefix 2400:7420::/32 from origin ASN(s) AS23456
+Prefix 2404:a3c0::/32 from origin ASN(s) AS23456
+Prefix 2404:c740::/48 from origin ASN(s) AS23456
+Prefix 2404:c740:1::/48 from origin ASN(s) AS23456
+Prefix 2602:feda:c90::/44 from origin ASN(s) AS23456
+Prefix 2a0f:607:1054::/48 from origin ASN(s) AS23456
+Prefix 2a0e:b107:1350::/44 from origin ASN(s) AS23456
+Prefix 2001:b000:591::/48 from origin ASN(s) AS23456
+Prefix 2001:b000:590::/48 from origin ASN(s) AS23456
+Prefix 2001:de4::/48 from origin ASN(s) AS23456
+Prefix 2602:feda:c10::/44 from origin ASN(s) AS23456
+Prefix 2a06:a005:1c0::/44 from origin ASN(s) AS23456
+Prefix 2a06:a005:1d0::/44 from origin ASN(s) AS23456
+Prefix 2a0e:8f02:f00e::/48 from origin ASN(s) AS23456
+Prefix 2401:4e60::/32 from origin ASN(s) AS23456
+Prefix 2a0f:6280:1130::/44 from origin ASN(s) AS23456
+Prefix 2a0f:9400:7346::/47 from origin ASN(s) AS23456
+Prefix 2a0f:9400:7346::/48 from origin ASN(s) AS23456
+Prefix 2a0f:9400:7340::/47 from origin ASN(s) AS23456
+Prefix 2a01:5042:2efd::/48 from origin ASN(s) AS23456
+Prefix 2a01:5042:2001::/48 from origin ASN(s) AS23456
+Prefix 2a01:5042:2eff::/48 from origin ASN(s) AS23456
+Prefix 2a06:9801:1569::/48 from origin ASN(s) AS23456
+Prefix 2a06:de00:ad00::/48 from origin ASN(s) AS23456
+Prefix 2a13:4c00:19::/48 from origin ASN(s) AS23456
+Prefix 2403:75c0:12::/48 from origin ASN(s) AS23456
+Prefix 2403:75c0:13::/48 from origin ASN(s) AS23456
+Prefix 2403:75c0:14::/48 from origin ASN(s) AS23456
+Prefix 2405:e3c0:7::/48 from origin ASN(s) AS23456
+Prefix 2001:df1:bf40::/48 from origin ASN(s) AS23456
+Prefix 2804:9848::/32 from origin ASN(s) AS23456
+Prefix 240a:a563::/32 from origin ASN(s) AS23456
+Prefix 240a:a5af::/32 from origin ASN(s) AS23456
+Prefix 240a:ab58::/32 from origin ASN(s) AS23456
+Prefix 240a:a5d7::/32 from origin ASN(s) AS23456
+Prefix 2402:6480::/32 from origin ASN(s) AS23456
+Prefix 2803:5450:8800::/38 from origin ASN(s) AS23456
+Prefix 2406:7900:7226::/48 from origin ASN(s) AS23456
+Prefix 2001:43f8:2::/48 from origin ASN(s) AS23456
+Prefix 240a:a624::/32 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:8::/48 from origin ASN(s) AS23456
+Prefix 240a:a156::/32 from origin ASN(s) AS23456
+Prefix 2001:678:d50::/48 from origin ASN(s) AS23456
+Prefix 2a0f:3784:102::/48 from origin ASN(s) AS23456
+Prefix 2a0f:3784:100::/40 from origin ASN(s) AS23456
+Prefix 240a:a7b5::/32 from origin ASN(s) AS23456
+Prefix 2a0f:85c1:e49::/48 from origin ASN(s) AS23456
+Prefix 2a14:7583:efd3::/48 from origin ASN(s) AS23456
+Prefix 2001:67c:23bc::/48 from origin ASN(s) AS23456
+Prefix 2602:f92a:d000::/40 from origin ASN(s) AS23456
+Prefix 2001:67c:d60::/48 from origin ASN(s) AS23456
+Prefix 2a0e:c940::/29 from origin ASN(s) AS23456
+Prefix 240a:a30f::/32 from origin ASN(s) AS23456
+Prefix 240a:a7ee::/32 from origin ASN(s) AS23456
+Prefix 240a:a669::/32 from origin ASN(s) AS23456
+Prefix 2a0c:9a40:8b70::/48 from origin ASN(s) AS23456
+Prefix 240a:a592::/32 from origin ASN(s) AS23456
+Prefix 240a:a53d::/32 from origin ASN(s) AS23456
+Prefix 2001:678:114::/48 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:9::/48 from origin ASN(s) AS23456
+Prefix 2a0c:b641:90a::/48 from origin ASN(s) AS23456
+Prefix 240a:a487::/32 from origin ASN(s) AS23456
+Prefix 240a:a741::/32 from origin ASN(s) AS23456
+Prefix 240a:a7bf::/32 from origin ASN(s) AS23456
+Prefix 2a0f:9400:7718::/48 from origin ASN(s) AS23456
+Prefix 2001:67c:a98::/48 from origin ASN(s) AS23456
+Prefix 2001:df4:2f80::/48 from origin ASN(s) AS23456
+Prefix 2a0f:85c1:d49::/48 from origin ASN(s) AS23456
+Prefix 2a06:9801:26::/48 from origin ASN(s) AS23456
+Prefix 240a:a7c6::/32 from origin ASN(s) AS23456
+Prefix 240a:a41c::/32 from origin ASN(s) AS23456
+Prefix 240a:a497::/32 from origin ASN(s) AS23456
+Prefix 240a:ab43::/32 from origin ASN(s) AS23456
+Prefix 2a14:1ec7:fffc::/48 from origin ASN(s) AS23456
+Prefix 2a0c:9a40:8310::/48 from origin ASN(s) AS23456
+Prefix 2a07:54c1:3900::/40 from origin ASN(s) AS23456
+Prefix 2001:3786:4456::/48 from origin ASN(s) AS23456
+Prefix 2001:3786:3779::/48 from origin ASN(s) AS23456
+Prefix 2a09:3f00:100b::/48 from origin ASN(s) AS23456
+Prefix 240a:abe7::/32 from origin ASN(s) AS23456
+Prefix 240a:a7d2::/32 from origin ASN(s) AS23456
+Prefix 240a:a7c0::/32 from origin ASN(s) AS23456
+Prefix 2406:840:fe51::/48 from origin ASN(s) AS23456
+Prefix 240a:a0f1::/32 from origin ASN(s) AS23456
+Prefix 240a:a386::/32 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:a::/48 from origin ASN(s) AS23456
+Prefix 240a:a574::/32 from origin ASN(s) AS23456
+Prefix 240a:a721::/32 from origin ASN(s) AS23456
+Prefix 240a:a42e::/32 from origin ASN(s) AS23456
+Prefix 240a:a2f5::/32 from origin ASN(s) AS23456
+Prefix 2a09:480::/29 from origin ASN(s) AS23456
+Prefix 240a:a6ec::/32 from origin ASN(s) AS23456
+Prefix 240a:a7a9::/32 from origin ASN(s) AS23456
+Prefix 2a0e:97c4:a622::/48 from origin ASN(s) AS23456
+Prefix 2a0e:97c4:a60f::/48 from origin ASN(s) AS23456
+Prefix 2a0e:97c4:a657::/48 from origin ASN(s) AS23456
+Prefix 2a0e:97c4:a6fd::/48 from origin ASN(s) AS23456
+Prefix 2a0e:97c4:a6c2::/48 from origin ASN(s) AS23456
+Prefix 2a0e:97c4:a76f::/48 from origin ASN(s) AS23456
+Prefix 2a0e:97c4:a525::/48 from origin ASN(s) AS23456
+Prefix 2a0c:e304:3::/48 from origin ASN(s) AS23456
+Prefix 240a:a48f::/32 from origin ASN(s) AS23456
+Prefix 240a:a491::/32 from origin ASN(s) AS23456
+Prefix 240a:a6e7::/32 from origin ASN(s) AS23456
+Prefix 240a:a454::/32 from origin ASN(s) AS23456
+Prefix 240a:a60e::/32 from origin ASN(s) AS23456
+Prefix 2a0c:b641:a80::/44 from origin ASN(s) AS23456
+Prefix 240a:aae9::/32 from origin ASN(s) AS23456
+Prefix 240a:a490::/32 from origin ASN(s) AS23456
+Prefix 240a:a62c::/32 from origin ASN(s) AS23456
+Prefix 240a:a03f::/32 from origin ASN(s) AS23456
+Prefix 2001:3786:baba::/48 from origin ASN(s) AS23456
+Prefix 2a05:dfc1:8230::/48 from origin ASN(s) AS23456
+Prefix 2a05:dfc1:8231::/48 from origin ASN(s) AS23456
+Prefix 2a0c:9a40:8713::/48 from origin ASN(s) AS23456
+Prefix 240a:a47d::/32 from origin ASN(s) AS23456
+Prefix 240a:a564::/32 from origin ASN(s) AS23456
+Prefix 2001:678:11cc::/48 from origin ASN(s) AS23456
+Prefix 240a:a757::/32 from origin ASN(s) AS23456
+Prefix 240a:a56e::/32 from origin ASN(s) AS23456
+Prefix 240a:a114::/32 from origin ASN(s) AS23456
+Prefix 2001:3c8:243::/48 from origin ASN(s) AS23456
+Prefix 2c0f:efe0::/32 from origin ASN(s) AS23456
+Prefix 2c0f:efe0:7000::/36 from origin ASN(s) AS23456
+Prefix 2c0f:efe0:7005::/48 from origin ASN(s) AS23456
+Prefix 2c0f:efe0:7007::/48 from origin ASN(s) AS23456
+Prefix 240a:a5b0::/32 from origin ASN(s) AS23456
+Prefix 240a:aa69::/32 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:b::/48 from origin ASN(s) AS23456
+Prefix 193.32.134.0/24 from origin ASN(s) AS23456
+Prefix 149.7.162.0/24 from origin ASN(s) AS23456
+Prefix 240a:a6f9::/32 from origin ASN(s) AS23456
+Prefix 240a:a6c0::/32 from origin ASN(s) AS23456
+Prefix 240a:a1da::/32 from origin ASN(s) AS23456
+Prefix 2a14:7583:f054::/46 from origin ASN(s) AS4288000245
+Prefix 2a0d:3dc1:c::/48 from origin ASN(s) AS23456
+Prefix 240a:aab0::/32 from origin ASN(s) AS23456
+Prefix 240a:abab::/32 from origin ASN(s) AS23456
+Prefix 240a:a125::/32 from origin ASN(s) AS23456
+Prefix 2a0e:b107:1ea5::/48 from origin ASN(s) AS23456
+Prefix 240a:a722::/32 from origin ASN(s) AS23456
+Prefix 240a:a01e::/32 from origin ASN(s) AS23456
+Prefix 240a:a5a2::/32 from origin ASN(s) AS23456
+Prefix 240a:a37c::/32 from origin ASN(s) AS23456
+Prefix 240a:a355::/32 from origin ASN(s) AS23456
+Prefix 2602:81f:800c::/48 from origin ASN(s) AS23456
+Prefix 240a:a643::/32 from origin ASN(s) AS23456
+Prefix 67.55.182.0/23 from origin ASN(s) AS65778
+Prefix 240a:aae6::/32 from origin ASN(s) AS23456
+Prefix 240a:a450::/32 from origin ASN(s) AS23456
+Prefix 240a:a554::/32 from origin ASN(s) AS23456
+Prefix 240a:a605::/32 from origin ASN(s) AS23456
+Prefix 240a:a221::/32 from origin ASN(s) AS23456
+Prefix 2a0a:87c0:ffe9::/48 from origin ASN(s) AS23456
+Prefix 2a06:9801:15bc::/48 from origin ASN(s) AS23456
+Prefix 240a:a638::/32 from origin ASN(s) AS23456
+Prefix 240a:a063::/32 from origin ASN(s) AS23456
+Prefix 240a:a17c::/32 from origin ASN(s) AS23456
+Prefix 240a:a1f9::/32 from origin ASN(s) AS23456
+Prefix 70.39.15.0/24 from origin ASN(s) AS65777
+Prefix 240a:aa20::/32 from origin ASN(s) AS23456
+Prefix 240a:aae4::/32 from origin ASN(s) AS23456
+Prefix 240a:a403::/32 from origin ASN(s) AS23456
+Prefix 240a:a1a7::/32 from origin ASN(s) AS23456
+Prefix 240a:a484::/32 from origin ASN(s) AS23456
+Prefix 240a:a79f::/32 from origin ASN(s) AS23456
+Prefix 240a:a4f9::/32 from origin ASN(s) AS23456
+Prefix 240a:a52c::/32 from origin ASN(s) AS23456
+Prefix 240a:a590::/32 from origin ASN(s) AS23456
+Prefix 2a06:de06:e66a::/48 from origin ASN(s) AS23456
+Prefix 2a10:ab80:3e5::/48 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:d::/48 from origin ASN(s) AS23456
+Prefix 84.44.80.0/24 from origin ASN(s) AS65593
+Prefix 170.77.180.0/24 from origin ASN(s) AS65645
+Prefix 185.37.99.0/24 from origin ASN(s) AS65540
+Prefix 200.29.130.0/24 from origin ASN(s) AS65542
+Prefix 46.221.6.0/24 from origin ASN(s) AS65989
+Prefix 38.97.57.0/24 from origin ASN(s) AS65534
+Prefix 192.187.8.0/24 from origin ASN(s) AS64537
+Prefix 208.126.101.0/24 from origin ASN(s) AS65778
+Prefix 240a:aac7::/32 from origin ASN(s) AS23456
+Prefix 240a:a343::/32 from origin ASN(s) AS23456
+Prefix 103.12.120.0/24 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:e::/48 from origin ASN(s) AS23456
+Prefix 103.104.84.0/24 from origin ASN(s) AS23456
+Prefix 103.48.24.0/24 from origin ASN(s) AS23456
+Prefix 103.48.25.0/24 from origin ASN(s) AS23456
+Prefix 103.104.85.0/24 from origin ASN(s) AS23456
+Prefix 240a:a32a::/32 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:f::/48 from origin ASN(s) AS23456
+Prefix 2a0c:b641:904::/48 from origin ASN(s) AS23456
+Prefix 2a07:4a00::/32 from origin ASN(s) AS23456
+Prefix 2a0c:b641:f95::/48 from origin ASN(s) AS23456
+Prefix 2a0e:aa07:e251::/48 from origin ASN(s) AS23456
+Prefix 2a0a:6040:600::/48 from origin ASN(s) AS23456
+Prefix 2a0a:6040:6fe::/48 from origin ASN(s) AS23456
+Prefix 2a0a:6040:601::/48 from origin ASN(s) AS23456
+Prefix 2a06:a005:1c7d::/48 from origin ASN(s) AS23456
+Prefix 2a0a:6040:6ff::/48 from origin ASN(s) AS23456
+Prefix 2a06:a005:2be0::/44 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:10::/48 from origin ASN(s) AS23456
+Prefix 240a:a57e::/32 from origin ASN(s) AS23456
+Prefix 2a14:7583:e7ff::/48 from origin ASN(s) AS23456
+Prefix 2a14:7583:f058::/46 from origin ASN(s) AS4288000245
+Prefix 2001:df6:4440::/48 from origin ASN(s) AS23456
+Prefix 2001:df7:a8c0::/48 from origin ASN(s) AS23456
+Prefix 2a0c:9a40:e270::/48 from origin ASN(s) AS23456
+Prefix 240a:a503::/32 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:11::/48 from origin ASN(s) AS23456
+Prefix 240a:a6de::/32 from origin ASN(s) AS23456
+Prefix 240a:a74e::/32 from origin ASN(s) AS23456
+Prefix 240a:a43b::/32 from origin ASN(s) AS23456
+Prefix 2a0d:d940:2020::/48 from origin ASN(s) AS23456
+Prefix 240a:a5bf::/32 from origin ASN(s) AS23456
+Prefix 240a:a5aa::/32 from origin ASN(s) AS23456
+Prefix 240a:a4bb::/32 from origin ASN(s) AS23456
+Prefix 240a:ab57::/32 from origin ASN(s) AS23456
+Prefix 240a:a3cd::/32 from origin ASN(s) AS23456
+Prefix 2a06:9f41:a899::/48 from origin ASN(s) AS23456
+Prefix 240a:a420::/32 from origin ASN(s) AS23456
+Prefix 240a:a68d::/32 from origin ASN(s) AS23456
+Prefix 240a:a352::/32 from origin ASN(s) AS23456
+Prefix 240a:a695::/32 from origin ASN(s) AS23456
+Prefix 2a14:7583:f310::/48 from origin ASN(s) AS23456
+Prefix 240a:ab8d::/32 from origin ASN(s) AS23456
+Prefix 240a:a622::/32 from origin ASN(s) AS23456
+Prefix 240a:ab70::/32 from origin ASN(s) AS23456
+Prefix 240a:a4c8::/32 from origin ASN(s) AS23456
+Prefix 2a0c:6500:10::/48 from origin ASN(s) AS23456
+Prefix 240a:a2f1::/32 from origin ASN(s) AS23456
+Prefix 240a:ab33::/32 from origin ASN(s) AS23456
+Prefix 2a13:4c00:1b::/48 from origin ASN(s) AS23456
+Prefix 2a14:9980:103::/48 from origin ASN(s) AS23456
+Prefix 2a14:9980::/32 from origin ASN(s) AS23456
+Prefix 2a14:9980:102::/48 from origin ASN(s) AS23456
+Prefix 2a06:a005:2caf::/48 from origin ASN(s) AS23456
+Prefix 2a0e:8f02:2180::/44 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:12::/48 from origin ASN(s) AS23456
+Prefix 240a:a536::/32 from origin ASN(s) AS23456
+Prefix 240a:aa62::/32 from origin ASN(s) AS23456
+Prefix 2605:dd40:10::/44 from origin ASN(s) AS23456
+Prefix 2605:dd40::/44 from origin ASN(s) AS23456
+Prefix 240a:a31b::/32 from origin ASN(s) AS23456
+Prefix 240a:aa17::/32 from origin ASN(s) AS23456
+Prefix 240a:a26b::/32 from origin ASN(s) AS23456
+Prefix 240a:abaf::/32 from origin ASN(s) AS23456
+Prefix 240a:a4d8::/32 from origin ASN(s) AS23456
+Prefix 240a:a63d::/32 from origin ASN(s) AS23456
+Prefix 240a:aa40::/32 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:13::/48 from origin ASN(s) AS23456
+Prefix 240a:a311::/32 from origin ASN(s) AS23456
+Prefix 240a:ab2c::/32 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:14::/48 from origin ASN(s) AS23456
+Prefix 240a:aa4d::/32 from origin ASN(s) AS23456
+Prefix 240a:a24d::/32 from origin ASN(s) AS23456
+Prefix 2a14:c380:a20::/48 from origin ASN(s) AS23456
+Prefix 240a:ab24::/32 from origin ASN(s) AS23456
+Prefix 2001:df7:e680::/48 from origin ASN(s) AS23456
+Prefix 240a:a337::/32 from origin ASN(s) AS23456
+Prefix 240a:a63f::/32 from origin ASN(s) AS23456
+Prefix 240a:a3e8::/32 from origin ASN(s) AS23456
+Prefix 240a:a39f::/32 from origin ASN(s) AS23456
+Prefix 240a:aa25::/32 from origin ASN(s) AS23456
+Prefix 240a:a147::/32 from origin ASN(s) AS23456
+Prefix 240a:aa87::/32 from origin ASN(s) AS23456
+Prefix 240a:a651::/32 from origin ASN(s) AS23456
+Prefix 240a:a4fb::/32 from origin ASN(s) AS23456
+Prefix 240a:abd0::/32 from origin ASN(s) AS23456
+Prefix 2001:67c:11e4::/48 from origin ASN(s) AS23456
+Prefix 240a:ab49::/32 from origin ASN(s) AS23456
+Prefix 240a:a565::/32 from origin ASN(s) AS23456
+Prefix 240a:a65e::/32 from origin ASN(s) AS23456
+Prefix 240a:a2c9::/32 from origin ASN(s) AS23456
+Prefix 240a:a3dd::/32 from origin ASN(s) AS23456
+Prefix 240a:aa14::/32 from origin ASN(s) AS23456
+Prefix 240a:a389::/32 from origin ASN(s) AS23456
+Prefix 2a07:6200:1::/48 from origin ASN(s) AS23456
+Prefix 240a:a557::/32 from origin ASN(s) AS23456
+Prefix 240a:a62e::/32 from origin ASN(s) AS23456
+Prefix 240a:a30d::/32 from origin ASN(s) AS23456
+Prefix 240a:a5e6::/32 from origin ASN(s) AS23456
+Prefix 240a:a549::/32 from origin ASN(s) AS23456
+Prefix 240a:a625::/32 from origin ASN(s) AS23456
+Prefix 240a:a3b2::/32 from origin ASN(s) AS23456
+Prefix 240a:a5fa::/32 from origin ASN(s) AS23456
+Prefix 240a:a734::/32 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:15::/48 from origin ASN(s) AS23456
+Prefix 240a:a098::/32 from origin ASN(s) AS23456
+Prefix 240a:a753::/32 from origin ASN(s) AS23456
+Prefix 2a14:7c0:5201::/48 from origin ASN(s) AS23456
+Prefix 240a:a5c6::/32 from origin ASN(s) AS23456
+Prefix 240a:a6b5::/32 from origin ASN(s) AS23456
+Prefix 240a:a64e::/32 from origin ASN(s) AS23456
+Prefix 240a:a2df::/32 from origin ASN(s) AS23456
+Prefix 240a:a446::/32 from origin ASN(s) AS23456
+Prefix 240a:abb4::/32 from origin ASN(s) AS23456
+Prefix 240a:a704::/32 from origin ASN(s) AS23456
+Prefix 240a:a372::/32 from origin ASN(s) AS23456
+Prefix 240a:aae5::/32 from origin ASN(s) AS23456
+Prefix 240a:a2bb::/32 from origin ASN(s) AS23456
+Prefix 240a:a5c7::/32 from origin ASN(s) AS23456
+Prefix 240a:aa5d::/32 from origin ASN(s) AS23456
+Prefix 240a:a344::/32 from origin ASN(s) AS23456
+Prefix 240a:a478::/32 from origin ASN(s) AS23456
+Prefix 240a:a209::/32 from origin ASN(s) AS23456
+Prefix 2602:f2a6:4::/48 from origin ASN(s) AS23456
+Prefix 2001:df4:f8c0::/48 from origin ASN(s) AS23456
+Prefix 240a:ab56::/32 from origin ASN(s) AS23456
+Prefix 240a:a443::/32 from origin ASN(s) AS23456
+Prefix 240a:a1bd::/32 from origin ASN(s) AS23456
+Prefix 240a:a7bc::/32 from origin ASN(s) AS23456
+Prefix 240a:ab92::/32 from origin ASN(s) AS23456
+Prefix 240a:a5e2::/32 from origin ASN(s) AS23456
+Prefix 240a:a730::/32 from origin ASN(s) AS23456
+Prefix 2a06:9801:151a::/48 from origin ASN(s) AS23456
+Prefix 2804:10fc::/32 from origin ASN(s) AS23456
+Prefix 2804:8934::/32 from origin ASN(s) AS23456
+Prefix 103.215.210.0/24 from origin ASN(s) AS23456
+Prefix 185.193.154.0/23 from origin ASN(s) AS23456
+Prefix 195.12.113.0/24 from origin ASN(s) AS65001
+Prefix 195.12.123.0/24 from origin ASN(s) AS65001
+Prefix 2a06:9801:15bf::/48 from origin ASN(s) AS23456
+Prefix 2a06:9801:795::/48 from origin ASN(s) AS23456
+Prefix 2602:f2dc:ab::/48 from origin ASN(s) AS23456
+Prefix 2a0e:4007:c00::/40 from origin ASN(s) AS23456
+Prefix 2a06:a005:2bc4::/46 from origin ASN(s) AS23456
+Prefix 2a10:ab80:3ef::/48 from origin ASN(s) AS23456
+Prefix 2a0a:6044:ae18::/48 from origin ASN(s) AS23456
+Prefix 2a06:9801:1592::/48 from origin ASN(s) AS23456
+Prefix 2a06:9801:15c6::/48 from origin ASN(s) AS23456
+Prefix 2a06:9801:396e::/48 from origin ASN(s) AS23456
+Prefix 2a06:9801:3961::/48 from origin ASN(s) AS23456
+Prefix 2a06:9801:3966::/48 from origin ASN(s) AS23456
+Prefix 2a0e:fd45:5001::/48 from origin ASN(s) AS23456
+Prefix 2a0e:fd45:5000::/48 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:19::/48 from origin ASN(s) AS23456
+Prefix 2a0e:4007:fff2::/48 from origin ASN(s) AS23456
+Prefix 2a06:9801:7ce::/48 from origin ASN(s) AS23456
+Prefix 2a06:9801:8d::/48 from origin ASN(s) AS23456
+Prefix 2a0f:85c1:e16::/48 from origin ASN(s) AS23456
+Prefix 165.56.52.0/24 from origin ASN(s) AS65262
+Prefix 2a06:9801:11::/48 from origin ASN(s) AS23456
+Prefix 240a:a623::/32 from origin ASN(s) AS23456
+Prefix 2a06:a001:a076::/48 from origin ASN(s) AS23456
+Prefix 2a0e:fd45:dc8::/48 from origin ASN(s) AS23456
+Prefix 2a0f:ca81:1338::/48 from origin ASN(s) AS23456
+Prefix 2a14:1ec7:f30d::/48 from origin ASN(s) AS23456
+Prefix 2a06:9801:15ef::/48 from origin ASN(s) AS23456
+Prefix 2a10:fa81:3340::/44 from origin ASN(s) AS23456
+Prefix 2a0b:4e07:867::/48 from origin ASN(s) AS23456
+Prefix 2a12:7a40:6627::/48 from origin ASN(s) AS23456
+Prefix 2a0b:b81:3517::/48 from origin ASN(s) AS23456
+Prefix 2a14:67c1:457::/48 from origin ASN(s) AS23456
+Prefix 2a0b:4e07:877::/48 from origin ASN(s) AS23456
+Prefix 2a12:7a40:6637::/48 from origin ASN(s) AS23456
+Prefix 2a0b:b81:3507::/48 from origin ASN(s) AS23456
+Prefix 2a14:67c1:447::/48 from origin ASN(s) AS23456
+Prefix 2a0b:4e07:847::/48 from origin ASN(s) AS23456
+Prefix 2a12:7a40:6607::/48 from origin ASN(s) AS23456
+Prefix 2a0b:b81:3537::/48 from origin ASN(s) AS23456
+Prefix 2a14:67c1:477::/48 from origin ASN(s) AS23456
+Prefix 2a0b:4e07:857::/48 from origin ASN(s) AS23456
+Prefix 2a12:7a40:6617::/48 from origin ASN(s) AS23456
+Prefix 2a0b:b81:3527::/48 from origin ASN(s) AS23456
+Prefix 2a14:67c1:467::/48 from origin ASN(s) AS23456
+Prefix 2a0b:4e07:827::/48 from origin ASN(s) AS23456
+Prefix 2a12:7a40:6667::/48 from origin ASN(s) AS23456
+Prefix 2a0b:b81:3557::/48 from origin ASN(s) AS23456
+Prefix 2a14:67c1:417::/48 from origin ASN(s) AS23456
+Prefix 2a0b:4e07:837::/48 from origin ASN(s) AS23456
+Prefix 2a12:7a40:6677::/48 from origin ASN(s) AS23456
+Prefix 2a0b:b81:3547::/48 from origin ASN(s) AS23456
+Prefix 2a14:67c1:407::/48 from origin ASN(s) AS23456
+Prefix 2a0b:4e07:807::/48 from origin ASN(s) AS23456
+Prefix 2a12:7a40:6647::/48 from origin ASN(s) AS23456
+Prefix 2a0b:b81:3577::/48 from origin ASN(s) AS23456
+Prefix 2a14:67c1:437::/48 from origin ASN(s) AS23456
+Prefix 2a0b:4e07:817::/48 from origin ASN(s) AS23456
+Prefix 2a12:7a40:6657::/48 from origin ASN(s) AS23456
+Prefix 2a0b:b81:3567::/48 from origin ASN(s) AS23456
+Prefix 2a14:67c1:427::/48 from origin ASN(s) AS23456
+Prefix 2a13:a5c7:3027::/48 from origin ASN(s) AS23456
+Prefix 2a13:a5c7:3037::/48 from origin ASN(s) AS23456
+Prefix 2a13:a5c7:3007::/48 from origin ASN(s) AS23456
+Prefix 2a13:a5c7:3017::/48 from origin ASN(s) AS23456
+Prefix 2a13:a5c7:3067::/48 from origin ASN(s) AS23456
+Prefix 2a13:a5c7:3077::/48 from origin ASN(s) AS23456
+Prefix 2a13:a5c7:3047::/48 from origin ASN(s) AS23456
+Prefix 2a13:a5c7:3057::/48 from origin ASN(s) AS23456
+Prefix 165.56.53.0/24 from origin ASN(s) AS65262
+Prefix 2001:678:13a8::/48 from origin ASN(s) AS23456
+Prefix 2a06:9801:7ff::/48 from origin ASN(s) AS23456
+Prefix 2a06:9801:3560::/48 from origin ASN(s) AS23456
+Prefix 2a0f:85c1:dd0::/48 from origin ASN(s) AS23456
+Prefix 103.111.85.0/24 from origin ASN(s) AS23456
+Prefix 80.238.186.0/24 from origin ASN(s) AS23456
+Prefix 2400:3dc0:5d::/48 from origin ASN(s) AS23456
+Prefix 156.244.3.0/24 from origin ASN(s) AS23456
+Prefix 156.244.43.0/24 from origin ASN(s) AS23456
+Prefix 2401:8360:2::/48 from origin ASN(s) AS23456
+Prefix 159.138.182.0/23 from origin ASN(s) AS23456
+Prefix 240a:a585::/32 from origin ASN(s) AS23456
+Prefix 102.68.20.0/24 from origin ASN(s) AS23456
+Prefix 2a13:a5c7:1602::/48 from origin ASN(s) AS23456
+Prefix 240a:abcc::/32 from origin ASN(s) AS23456
+Prefix 2a07:54c1:2202::/48 from origin ASN(s) AS23456
+Prefix 2400:54a0:2110::/48 from origin ASN(s) AS23456
+Prefix 2a06:9801:158a::/48 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:1a::/48 from origin ASN(s) AS23456
+Prefix 2a12:cb41:b02::/48 from origin ASN(s) AS23456
+Prefix 240a:aae0::/32 from origin ASN(s) AS23456
+Prefix 2001:df7:9ec0::/48 from origin ASN(s) AS23456
+Prefix 2403:b840:d::/48 from origin ASN(s) AS23456
+Prefix 2403:b840:f::/48 from origin ASN(s) AS23456
+Prefix 2403:b840:2::/48 from origin ASN(s) AS23456
+Prefix 2403:b840:3::/48 from origin ASN(s) AS23456
+Prefix 2403:b840:b::/48 from origin ASN(s) AS23456
+Prefix 2403:b840:8::/48 from origin ASN(s) AS23456
+Prefix 2403:b840:6::/48 from origin ASN(s) AS23456
+Prefix 2403:b840:7::/48 from origin ASN(s) AS23456
+Prefix 2403:b840:a::/48 from origin ASN(s) AS23456
+Prefix 2403:b840:e::/48 from origin ASN(s) AS23456
+Prefix 2403:b840:5::/48 from origin ASN(s) AS23456
+Prefix 2403:b840:9::/48 from origin ASN(s) AS23456
+Prefix 2403:b840:4::/48 from origin ASN(s) AS23456
+Prefix 2403:b840:c::/48 from origin ASN(s) AS23456
+Prefix 2403:b840:1::/48 from origin ASN(s) AS23456
+Prefix 2403:b840::/32 from origin ASN(s) AS23456
+Prefix 240a:a76d::/32 from origin ASN(s) AS23456
+Prefix 240a:a6d0::/32 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:1b::/48 from origin ASN(s) AS23456
+Prefix 2403:a540:301::/48 from origin ASN(s) AS23456
+Prefix 240a:a5ff::/32 from origin ASN(s) AS23456
+Prefix 240a:a72b::/32 from origin ASN(s) AS23456
+Prefix 240a:a619::/32 from origin ASN(s) AS23456
+Prefix 240a:a6ea::/32 from origin ASN(s) AS23456
+Prefix 240a:a072::/32 from origin ASN(s) AS23456
+Prefix 240a:a626::/32 from origin ASN(s) AS23456
+Prefix 240a:ab4f::/32 from origin ASN(s) AS23456
+Prefix 2403:a540:4::/48 from origin ASN(s) AS23456
+Prefix 2403:a540:a::/48 from origin ASN(s) AS23456
+Prefix 2403:a540:b::/48 from origin ASN(s) AS23456
+Prefix 2403:a540:5::/48 from origin ASN(s) AS23456
+Prefix 2403:a540:7::/48 from origin ASN(s) AS23456
+Prefix 2403:a540:3::/48 from origin ASN(s) AS23456
+Prefix 2403:a540:6::/48 from origin ASN(s) AS23456
+Prefix 2403:a540:9::/48 from origin ASN(s) AS23456
+Prefix 2403:a540:8::/48 from origin ASN(s) AS23456
+Prefix 2403:a540:2::/48 from origin ASN(s) AS23456
+Prefix 240a:a7bd::/32 from origin ASN(s) AS23456
+Prefix 240a:a2f6::/32 from origin ASN(s) AS23456
+Prefix 240a:aaa1::/32 from origin ASN(s) AS23456
+Prefix 240a:a470::/32 from origin ASN(s) AS23456
+Prefix 240a:a631::/32 from origin ASN(s) AS23456
+Prefix 2a04:2504::/48 from origin ASN(s) AS23456
+Prefix 240a:aa02::/32 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:1c::/48 from origin ASN(s) AS23456
+Prefix 240a:a347::/32 from origin ASN(s) AS23456
+Prefix 2a13:9500:44::/48 from origin ASN(s) AS23456
+Prefix 2a0c:6500:23e::/48 from origin ASN(s) AS23456
+Prefix 2a0e:46c6:4fe::/48 from origin ASN(s) AS23456
+Prefix 240a:a265::/32 from origin ASN(s) AS23456
+Prefix 240a:a662::/32 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:1d::/48 from origin ASN(s) AS23456
+Prefix 240a:a64a::/32 from origin ASN(s) AS23456
+Prefix 240a:a5d8::/32 from origin ASN(s) AS23456
+Prefix 2001:418:3f2::/48 from origin ASN(s) AS23456
+Prefix 2a07:ff00::/29 from origin ASN(s) AS23456
+Prefix 240a:a51d::/32 from origin ASN(s) AS23456
+Prefix 240a:aaac::/32 from origin ASN(s) AS23456
+Prefix 240a:a54d::/32 from origin ASN(s) AS23456
+Prefix 240a:a5bd::/32 from origin ASN(s) AS23456
+Prefix 240a:a69f::/32 from origin ASN(s) AS23456
+Prefix 2a01:e900:10::/44 from origin ASN(s) AS23456
+Prefix 2a01:e900:bb::/48 from origin ASN(s) AS23456
+Prefix 2a01:e900::/44 from origin ASN(s) AS23456
+Prefix 2a01:e900:ac::/48 from origin ASN(s) AS23456
+Prefix 240a:aa2a::/32 from origin ASN(s) AS23456
+Prefix 2a11:2a80::/29 from origin ASN(s) AS23456
+Prefix 2a11:29c0:20::/48 from origin ASN(s) AS23456
+Prefix 2a11:29c0:21::/48 from origin ASN(s) AS23456
+Prefix 240a:a583::/32 from origin ASN(s) AS23456
+Prefix 2a0c:b641:f94::/48 from origin ASN(s) AS23456
+Prefix 2401:e20:2000::/36 from origin ASN(s) AS23456
+Prefix 2001:df7:98c0::/48 from origin ASN(s) AS23456
+Prefix 2a0c:9a40:d601::/48 from origin ASN(s) AS23456
+Prefix 2a0c:9a40:d600::/48 from origin ASN(s) AS23456
+Prefix 2a0c:9a40:d640::/48 from origin ASN(s) AS23456
+Prefix 2a0c:9a40:d603::/48 from origin ASN(s) AS23456
+Prefix 2a0c:9a40:d600::/40 from origin ASN(s) AS23456
+Prefix 2a0c:9a40:d60b::/48 from origin ASN(s) AS23456
+Prefix 2a0c:9a40:d60a::/48 from origin ASN(s) AS23456
+Prefix 2a0c:9a40:d602::/48 from origin ASN(s) AS23456
+Prefix 2a0c:9a40:d60c::/48 from origin ASN(s) AS23456
+Prefix 2406:ea80:200::/40 from origin ASN(s) AS23456
+Prefix 2a06:9801:87::/48 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:1e::/48 from origin ASN(s) AS23456
+Prefix 2a14:7581:feb::/48 from origin ASN(s) AS23456
+Prefix 2001:df4:4d40::/48 from origin ASN(s) AS23456
+Prefix 240a:a259::/32 from origin ASN(s) AS23456
+Prefix 2a11:1300::/29 from origin ASN(s) AS23456
+Prefix 2400:6c60:4::/48 from origin ASN(s) AS23456
+Prefix 2400:6c60::/32 from origin ASN(s) AS23456
+Prefix 2001:df6:8280::/48 from origin ASN(s) AS23456
+Prefix 240a:a3c0::/32 from origin ASN(s) AS23456
+Prefix 240a:a69a::/32 from origin ASN(s) AS23456
+Prefix 151.158.136.0/24 from origin ASN(s) AS65500
+Prefix 240a:aacc::/32 from origin ASN(s) AS23456
+Prefix 240a:a28d::/32 from origin ASN(s) AS23456
+Prefix 240a:aa7a::/32 from origin ASN(s) AS23456
+Prefix 240a:a185::/32 from origin ASN(s) AS23456
+Prefix 240a:aadf::/32 from origin ASN(s) AS23456
+Prefix 240a:aa90::/32 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:1f::/48 from origin ASN(s) AS23456
+Prefix 240a:a621::/32 from origin ASN(s) AS23456
+Prefix 240a:a5f3::/32 from origin ASN(s) AS23456
+Prefix 240a:aa8e::/32 from origin ASN(s) AS23456
+Prefix 240a:aa0e::/32 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:20::/48 from origin ASN(s) AS23456
+Prefix 2a0e:8340:3::/48 from origin ASN(s) AS23456
+Prefix 2a0e:8340:1::/48 from origin ASN(s) AS23456
+Prefix 2a0e:8340:5::/48 from origin ASN(s) AS23456
+Prefix 2a0e:8340:4::/48 from origin ASN(s) AS23456
+Prefix 2a0e:8340:2::/48 from origin ASN(s) AS23456
+Prefix 240a:a7df::/32 from origin ASN(s) AS23456
+Prefix 240a:a135::/32 from origin ASN(s) AS23456
+Prefix 240a:a9fb::/32 from origin ASN(s) AS23456
+Prefix 2a11:5680::/29 from origin ASN(s) AS23456
+Prefix 2a09:1c0::/29 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:21::/48 from origin ASN(s) AS23456
+Prefix 2407:4d40:6::/48 from origin ASN(s) AS23456
+Prefix 2407:4d40:4::/48 from origin ASN(s) AS23456
+Prefix 2407:4d40:1::/48 from origin ASN(s) AS23456
+Prefix 2407:4d40:3::/48 from origin ASN(s) AS23456
+Prefix 2407:4d40:2::/48 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:22::/48 from origin ASN(s) AS23456
+Prefix 2a0c:b642:a00::/48 from origin ASN(s) AS23456
+Prefix 2a0e:46c4:2d11::/48 from origin ASN(s) AS23456
+Prefix 2a0e:46c4:2d13::/48 from origin ASN(s) AS23456
+Prefix 2a0e:46c4:2d14::/48 from origin ASN(s) AS23456
+Prefix 2a14:c380:2af::/48 from origin ASN(s) AS23456
+Prefix 2a0f:b240:7702::/48 from origin ASN(s) AS23456
+Prefix 2001:df3:3ac0::/48 from origin ASN(s) AS23456
+Prefix 2a10:fac0::/29 from origin ASN(s) AS23456
+Prefix 49.156.59.0/24 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:23::/48 from origin ASN(s) AS23456
+Prefix 2001:678:1294::/48 from origin ASN(s) AS23456
+Prefix 2a0c:9a40:85d0::/48 from origin ASN(s) AS23456
+Prefix 2a06:d1c1:8d::/48 from origin ASN(s) AS23456
+Prefix 2806:33b:6000::/36 from origin ASN(s) AS23456
+Prefix 2a0f:b380::/29 from origin ASN(s) AS23456
+Prefix 2a0c:9a40:8540::/48 from origin ASN(s) AS23456
+Prefix 2a14:c380:325::/48 from origin ASN(s) AS23456
+Prefix 2001:3380::/29 from origin ASN(s) AS23456
+Prefix 240a:a2ef::/32 from origin ASN(s) AS23456
+Prefix 2a04:f700::/29 from origin ASN(s) AS23456
+Prefix 240a:aba9::/32 from origin ASN(s) AS23456
+Prefix 2a06:d1c1:80::/48 from origin ASN(s) AS23456
+Prefix 2a06:d1c1:81::/48 from origin ASN(s) AS23456
+Prefix 2001:67c:21a8::/48 from origin ASN(s) AS23456
+Prefix 2a06:d1c1:80::/44 from origin ASN(s) AS23456
+Prefix 2a0e:c180::/29 from origin ASN(s) AS23456
+Prefix 2a0c:da04:15::/48 from origin ASN(s) AS23456
+Prefix 240d:c010:212::/48 from origin ASN(s) AS23456
+Prefix 2a05:c580::/29 from origin ASN(s) AS23456
+Prefix 2c0f:efe8::/32 from origin ASN(s) AS23456
+Prefix 2a14:7580:d43::/48 from origin ASN(s) AS23456
+Prefix 2a14:7580:d42::/48 from origin ASN(s) AS23456
+Prefix 2a14:7580:d41::/48 from origin ASN(s) AS23456
+Prefix 2a06:99c0::/29 from origin ASN(s) AS23456
+Prefix 2a0f:1cc5:2000::/40 from origin ASN(s) AS23456
+Prefix 2a12:cb41:10ff::/48 from origin ASN(s) AS23456
+Prefix 240a:a33c::/32 from origin ASN(s) AS23456
+Prefix 2a0f:1cc6:b211::/48 from origin ASN(s) AS23456
+Prefix 2406:840:e621::/48 from origin ASN(s) AS23456
+Prefix 2406:840:e620::/48 from origin ASN(s) AS23456
+Prefix 2a14:7580:d00::/44 from origin ASN(s) AS23456
+Prefix 49.156.58.0/24 from origin ASN(s) AS23456
+Prefix 2a0f:6580:104::/48 from origin ASN(s) AS23456
+Prefix 2405:acc0::/32 from origin ASN(s) AS23456
+Prefix 2a0f:6284:4c50::/44 from origin ASN(s) AS23456
+Prefix 2a14:7580:d20::/48 from origin ASN(s) AS23456
+Prefix 2a14:7580:d10::/44 from origin ASN(s) AS23456
+Prefix 2a14:7580:d21::/48 from origin ASN(s) AS23456
+Prefix 2a14:7580:d23::/48 from origin ASN(s) AS23456
+Prefix 2a14:7580:d22::/48 from origin ASN(s) AS23456
+Prefix 2a0f:1cc5:f03::/48 from origin ASN(s) AS23456
+Prefix 2402:b040:fde9::/48 from origin ASN(s) AS23456
+Prefix 2402:b040:fd::/48 from origin ASN(s) AS23456
+Prefix 2402:b040:ffff::/48 from origin ASN(s) AS23456
+Prefix 2001:df5:a300::/48 from origin ASN(s) AS23456
+Prefix 240a:a46b::/32 from origin ASN(s) AS23456
+Prefix 240a:aa44::/32 from origin ASN(s) AS23456
+Prefix 2a13:4c00:1e::/48 from origin ASN(s) AS23456
+Prefix 2403:6380:30::/48 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:24::/48 from origin ASN(s) AS23456
+Prefix 103.234.34.0/23 from origin ASN(s) AS23456
+Prefix 103.234.35.0/24 from origin ASN(s) AS23456
+Prefix 103.234.34.0/24 from origin ASN(s) AS23456
+Prefix 103.176.143.0/24 from origin ASN(s) AS23456
+Prefix 103.165.252.0/24 from origin ASN(s) AS23456
+Prefix 240a:a7b2::/32 from origin ASN(s) AS23456
+Prefix 240a:a55e::/32 from origin ASN(s) AS23456
+Prefix 2806:3b5::/32 from origin ASN(s) AS23456
+Prefix 2a09:c440::/29 from origin ASN(s) AS23456
+Prefix 2a0a:9e00::/29 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:25::/48 from origin ASN(s) AS23456
+Prefix 122.248.44.0/24 from origin ASN(s) AS23456
+Prefix 2a13:de40::/29 from origin ASN(s) AS23456
+Prefix 2001:3080::/29 from origin ASN(s) AS23456
+Prefix 2403:6380:31::/48 from origin ASN(s) AS23456
+Prefix 2a0e:8780::/29 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:26::/48 from origin ASN(s) AS23456
+Prefix 2a11:3900::/29 from origin ASN(s) AS23456
+Prefix 240a:a80f::/32 from origin ASN(s) AS23456
+Prefix 2a11:b800::/29 from origin ASN(s) AS23456
+Prefix 240a:ab61::/32 from origin ASN(s) AS23456
+Prefix 240a:a68e::/32 from origin ASN(s) AS23456
+Prefix 2a09:2240::/29 from origin ASN(s) AS23456
+Prefix 2a09:22c0::/29 from origin ASN(s) AS23456
+Prefix 240a:ab83::/32 from origin ASN(s) AS23456
+Prefix 240a:aa65::/32 from origin ASN(s) AS23456
+Prefix 2405:17c0::/32 from origin ASN(s) AS23456
+Prefix 2a11:4f40::/29 from origin ASN(s) AS23456
+Prefix 240a:a756::/32 from origin ASN(s) AS23456
+Prefix 240a:a746::/32 from origin ASN(s) AS23456
+Prefix 2406:b240:2000::/48 from origin ASN(s) AS23456
+Prefix 2001:448a:2095::/48 from origin ASN(s) AS65213
+Prefix 240a:ab02::/32 from origin ASN(s) AS23456
+Prefix 240a:abd5::/32 from origin ASN(s) AS23456
+Prefix 240a:a14d::/32 from origin ASN(s) AS23456
+Prefix 2406:b240:2001::/48 from origin ASN(s) AS23456
+Prefix 2406:b240:2002::/48 from origin ASN(s) AS23456
+Prefix 240a:a2b7::/32 from origin ASN(s) AS23456
+Prefix 240a:a515::/32 from origin ASN(s) AS23456
+Prefix 240a:a61c::/32 from origin ASN(s) AS23456
+Prefix 240a:a7fc::/32 from origin ASN(s) AS23456
+Prefix 240a:a31d::/32 from origin ASN(s) AS23456
+Prefix 240a:a48a::/32 from origin ASN(s) AS23456
+Prefix 240a:a7ed::/32 from origin ASN(s) AS23456
+Prefix 2001:df6:a080::/48 from origin ASN(s) AS23456
+Prefix 240a:a6ee::/32 from origin ASN(s) AS23456
+Prefix 240a:aa1c::/32 from origin ASN(s) AS23456
+Prefix 2a12:cb41:80d::/48 from origin ASN(s) AS23456
+Prefix 240a:a709::/32 from origin ASN(s) AS23456
+Prefix 240a:a534::/32 from origin ASN(s) AS23456
+Prefix 240a:a731::/32 from origin ASN(s) AS23456
+Prefix 240a:aaeb::/32 from origin ASN(s) AS23456
+Prefix 240a:a29e::/32 from origin ASN(s) AS23456
+Prefix 240a:a208::/32 from origin ASN(s) AS23456
+Prefix 240a:a3ce::/32 from origin ASN(s) AS23456
+Prefix 2a13:9500:169::/48 from origin ASN(s) AS23456
+Prefix 240a:a646::/32 from origin ASN(s) AS23456
+Prefix 240a:a407::/32 from origin ASN(s) AS23456
+Prefix 240a:a5c0::/32 from origin ASN(s) AS23456
+Prefix 240a:aa7c::/32 from origin ASN(s) AS23456
+Prefix 240a:a737::/32 from origin ASN(s) AS23456
+Prefix 240a:a68b::/32 from origin ASN(s) AS23456
+Prefix 240a:a4a8::/32 from origin ASN(s) AS23456
+Prefix 240a:abe2::/32 from origin ASN(s) AS23456
+Prefix 240a:a051::/32 from origin ASN(s) AS23456
+Prefix 240a:a363::/32 from origin ASN(s) AS23456
+Prefix 240a:a74d::/32 from origin ASN(s) AS23456
+Prefix 240a:aa77::/32 from origin ASN(s) AS23456
+Prefix 240a:a281::/32 from origin ASN(s) AS23456
+Prefix 2a0c:9a40:e1b0::/48 from origin ASN(s) AS23456
+Prefix 240a:a654::/32 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:28::/48 from origin ASN(s) AS23456
+Prefix 240a:aae2::/32 from origin ASN(s) AS23456
+Prefix 240a:a706::/32 from origin ASN(s) AS23456
+Prefix 2406:24c0:4::/48 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:29::/48 from origin ASN(s) AS23456
+Prefix 2803:a310::/32 from origin ASN(s) AS23456
+Prefix 240a:a007::/32 from origin ASN(s) AS23456
+Prefix 2a13:4c00:1f::/48 from origin ASN(s) AS23456
+Prefix 2001:4488:100a::/48 from origin ASN(s) AS64646
+Prefix 2602:feda:b8c::/48 from origin ASN(s) AS23456
+Prefix 2a0c:da04:12::/48 from origin ASN(s) AS23456
+Prefix 2a0c:da04:11::/48 from origin ASN(s) AS23456
+Prefix 2a0c:da04:10::/48 from origin ASN(s) AS23456
+Prefix 2401:af20:dfd2::/48 from origin ASN(s) AS23456
+Prefix 2a0e:b107:1a30::/48 from origin ASN(s) AS23456
+Prefix 2a12:3fc2:dfd2::/48 from origin ASN(s) AS23456
+Prefix 2401:af20:dfd5::/48 from origin ASN(s) AS23456
+Prefix 2a12:3fc2:dfdb::/48 from origin ASN(s) AS23456
+Prefix 2a12:3fc2:dfd5::/48 from origin ASN(s) AS23456
+Prefix 2401:af20:dfdb::/48 from origin ASN(s) AS23456
+Prefix 2a0e:b107:1a33::/48 from origin ASN(s) AS23456
+Prefix 2401:af20:f03c::/48 from origin ASN(s) AS23456
+Prefix 2401:af20:41c::/46 from origin ASN(s) AS23456
+Prefix 2a0c:9a40:8714::/48 from origin ASN(s) AS23456
+Prefix 2a0e:b107:1a3e::/47 from origin ASN(s) AS23456
+Prefix 2a0e:b107:1a30::/45 from origin ASN(s) AS23456
+Prefix 2a10:fa81:a01::/48 from origin ASN(s) AS23456
+Prefix 2a10:fa81:a00::/40 from origin ASN(s) AS23456
+Prefix 2a12:3fc2:df00::/40 from origin ASN(s) AS23456
+Prefix 2401:af20:4000::/34 from origin ASN(s) AS23456
+Prefix 2401:af20:2000::/35 from origin ASN(s) AS23456
+Prefix 2401:af20:8000::/33 from origin ASN(s) AS23456
+Prefix 2401:af20::/36 from origin ASN(s) AS23456
+Prefix 2602:f9f6:410::/44 from origin ASN(s) AS23456
+Prefix 2602:ff44:800::/38 from origin ASN(s) AS23456
+Prefix 2a0c:9a40:8710::/48 from origin ASN(s) AS23456
+Prefix 2a0f:6280:1009::/48 from origin ASN(s) AS23456
+Prefix 2a05:b0c6:9033::/48 from origin ASN(s) AS23456
+Prefix 2a12:3fc2:dfaa::/48 from origin ASN(s) AS23456
+Prefix 2401:af20:dfdf::/48 from origin ASN(s) AS23456
+Prefix 2a12:3fc2:dfdf::/48 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:2b::/48 from origin ASN(s) AS23456
+Prefix 2001:df5:e680::/48 from origin ASN(s) AS23456
+Prefix 2406:f00:1::/48 from origin ASN(s) AS23456
+Prefix 2806:45e::/32 from origin ASN(s) AS23456
+Prefix 2a05:d4c0:fffe::/48 from origin ASN(s) AS23456
+Prefix 2401:af20:1a3f::/48 from origin ASN(s) AS23456
+Prefix 2001:df3:8a80::/48 from origin ASN(s) AS23456
+Prefix 2606:5040::/40 from origin ASN(s) AS23456
+Prefix 2402:5660::/32 from origin ASN(s) AS23456
+Prefix 2401:af20:1ad4::/48 from origin ASN(s) AS23456
+Prefix 2001:678:b7c::/48 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:2d::/48 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:2e::/48 from origin ASN(s) AS23456
+Prefix 240a:a559::/32 from origin ASN(s) AS23456
+Prefix 2c0f:e888::/32 from origin ASN(s) AS23456
+Prefix 240a:a438::/32 from origin ASN(s) AS23456
+Prefix 240a:a726::/32 from origin ASN(s) AS23456
+Prefix 240a:a53c::/32 from origin ASN(s) AS23456
+Prefix 240a:a27e::/32 from origin ASN(s) AS23456
+Prefix 240a:aa82::/32 from origin ASN(s) AS23456
+Prefix 240a:abac::/32 from origin ASN(s) AS23456
+Prefix 240a:a751::/32 from origin ASN(s) AS23456
+Prefix 240a:a792::/32 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:2f::/48 from origin ASN(s) AS23456
+Prefix 240a:aa80::/32 from origin ASN(s) AS23456
+Prefix 240a:aae7::/32 from origin ASN(s) AS23456
+Prefix 240a:a735::/32 from origin ASN(s) AS23456
+Prefix 240a:a64f::/32 from origin ASN(s) AS23456
+Prefix 2a0f:85c1:805::/48 from origin ASN(s) AS23456
+Prefix 2a0f:6284:60::/48 from origin ASN(s) AS23456
+Prefix 2405:17c0::/48 from origin ASN(s) AS23456
+Prefix 2405:17c0:200::/48 from origin ASN(s) AS23456
+Prefix 2405:17c0:a00::/48 from origin ASN(s) AS23456
+Prefix 2405:17c0:b00::/48 from origin ASN(s) AS23456
+Prefix 2405:17c0:c00::/48 from origin ASN(s) AS23456
+Prefix 2405:17c0:100::/40 from origin ASN(s) AS23456
+Prefix 2405:17c0:c00::/40 from origin ASN(s) AS23456
+Prefix 2405:17c0::/40 from origin ASN(s) AS23456
+Prefix 2405:17c0:100::/48 from origin ASN(s) AS23456
+Prefix 2405:17c0:300::/48 from origin ASN(s) AS23456
+Prefix 2405:17c0:300::/40 from origin ASN(s) AS23456
+Prefix 2402:68c0:d000::/36 from origin ASN(s) AS23456
+Prefix 2402:68c0:c000::/36 from origin ASN(s) AS23456
+Prefix 2001:df3:5cc0::/48 from origin ASN(s) AS23456
+Prefix 2001:67c:828::/48 from origin ASN(s) AS23456
+Prefix 2a05:d4c1:1000::/37 from origin ASN(s) AS23456
+Prefix 2a05:d4c0:ffff::/48 from origin ASN(s) AS23456
+Prefix 2a13:4c00:20::/48 from origin ASN(s) AS23456
+Prefix 240a:ab9a::/32 from origin ASN(s) AS23456
+Prefix 240a:a432::/32 from origin ASN(s) AS23456
+Prefix 240a:a4d9::/32 from origin ASN(s) AS23456
+Prefix 2001:678:1470::/48 from origin ASN(s) AS23456
+Prefix 2001:67c:c74::/48 from origin ASN(s) AS23456
+Prefix 2001:678:1474::/48 from origin ASN(s) AS23456
+Prefix 2a06:a001:a080::/44 from origin ASN(s) AS23456
+Prefix 2403:a540:300::/48 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:33::/48 from origin ASN(s) AS23456
+Prefix 2001:43f8:1640::/48 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:34::/48 from origin ASN(s) AS23456
+Prefix 2407:4d40::/48 from origin ASN(s) AS23456
+Prefix 2407:4d40:5::/48 from origin ASN(s) AS23456
+Prefix 2a13:7cc0:2aa1::/48 from origin ASN(s) AS23456
+Prefix 2a0a:6040:f601::/48 from origin ASN(s) AS23456
+Prefix 2803:7f50:5300::/40 from origin ASN(s) AS23456
+Prefix 2400:d9e0::/32 from origin ASN(s) AS23456
+Prefix 240a:a642::/32 from origin ASN(s) AS23456
+Prefix 2804:f68:7000::/36 from origin ASN(s) AS23456
+Prefix 2a0e:4003:bb00::/48 from origin ASN(s) AS23456
+Prefix 111.92.155.0/24 from origin ASN(s) AS23456
+Prefix 111.92.148.0/24 from origin ASN(s) AS23456
+Prefix 111.92.147.0/24 from origin ASN(s) AS23456
+Prefix 111.92.156.0/24 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:35::/48 from origin ASN(s) AS23456
+Prefix 2a13:4c00:21::/48 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:36::/48 from origin ASN(s) AS23456
+Prefix 240a:aa75::/32 from origin ASN(s) AS23456
+Prefix 240a:aa31::/32 from origin ASN(s) AS23456
+Prefix 240a:a7e4::/32 from origin ASN(s) AS23456
+Prefix 240a:aa6e::/32 from origin ASN(s) AS23456
+Prefix 240a:a6a1::/32 from origin ASN(s) AS23456
+Prefix 240a:a5c5::/32 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:37::/48 from origin ASN(s) AS23456
+Prefix 240a:a707::/32 from origin ASN(s) AS23456
+Prefix 240a:a266::/32 from origin ASN(s) AS23456
+Prefix 2403:140:ff18::/48 from origin ASN(s) AS23456
+Prefix 2001:df3:3780::/48 from origin ASN(s) AS23456
+Prefix 2a10:6e40::/30 from origin ASN(s) AS23456
+Prefix 2001:678:ac4::/48 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:38::/48 from origin ASN(s) AS23456
+Prefix 240a:a339::/32 from origin ASN(s) AS23456
+Prefix 240a:a7b3::/32 from origin ASN(s) AS23456
+Prefix 240a:aa72::/32 from origin ASN(s) AS23456
+Prefix 240a:a56b::/32 from origin ASN(s) AS23456
+Prefix 2804:8240:8000::/34 from origin ASN(s) AS23456
+Prefix 240a:ab04::/32 from origin ASN(s) AS23456
+Prefix 2a13:7cc0:2ca1::/48 from origin ASN(s) AS23456
+Prefix 240a:a126::/32 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:39::/48 from origin ASN(s) AS23456
+Prefix 2a13:7cc0:2aa2::/48 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:3a::/48 from origin ASN(s) AS23456
+Prefix 240a:abb5::/32 from origin ASN(s) AS23456
+Prefix 240a:a06c::/32 from origin ASN(s) AS23456
+Prefix 240a:a45b::/32 from origin ASN(s) AS23456
+Prefix 240a:a1b0::/32 from origin ASN(s) AS23456
+Prefix 240a:ab54::/32 from origin ASN(s) AS23456
+Prefix 240a:a41d::/32 from origin ASN(s) AS23456
+Prefix 240a:a581::/32 from origin ASN(s) AS23456
+Prefix 240a:a2d6::/32 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:3b::/48 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:3c::/48 from origin ASN(s) AS23456
+Prefix 2806:464:200::/40 from origin ASN(s) AS23456
+Prefix 2a06:a005:5ae::/48 from origin ASN(s) AS23456
+Prefix 2001:678:f24::/48 from origin ASN(s) AS23456
+Prefix 2a06:a005:484::/48 from origin ASN(s) AS23456
+Prefix 2a13:4c00:22::/48 from origin ASN(s) AS23456
+Prefix 2804:8f3c:8040::/44 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:3d::/48 from origin ASN(s) AS23456
+Prefix 2a13:7cc0:3aa1::/48 from origin ASN(s) AS23456
+Prefix 2001:df3:c140::/48 from origin ASN(s) AS23456
+Prefix 2801:b6::/32 from origin ASN(s) AS23456
+Prefix 2a13:7cc0:2aa3::/48 from origin ASN(s) AS23456
+Prefix 2407:6f80:1310::/48 from origin ASN(s) AS23456
+Prefix 2803:8b50::/32 from origin ASN(s) AS23456
+Prefix 2401:5a0:bbbb::/48 from origin ASN(s) AS23456
+Prefix 2406:840:eb0b::/48 from origin ASN(s) AS23456
+Prefix 2401:f9e0:8000::/36 from origin ASN(s) AS23456
+Prefix 2401:f9e0::/32 from origin ASN(s) AS23456
+Prefix 2a12:3fc2:ddff::/48 from origin ASN(s) AS23456
+Prefix 2a0e:b107:2710::/44 from origin ASN(s) AS23456
+Prefix 2406:840:9840::/44 from origin ASN(s) AS23456
+Prefix 2a0e:8f02:f046::/48 from origin ASN(s) AS23456
+Prefix 2a0e:b107:2711::/48 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:3e::/48 from origin ASN(s) AS23456
+Prefix 2a0b:4e07:bb::/48 from origin ASN(s) AS23456
+Prefix 2a14:7580:204::/48 from origin ASN(s) AS23456
+Prefix 2a0a:6044:9000::/36 from origin ASN(s) AS23456
+Prefix 2a06:1281:a000::/36 from origin ASN(s) AS23456
+Prefix 2a06:1281:b000::/36 from origin ASN(s) AS23456
+Prefix 2a14:7580:2a30::/44 from origin ASN(s) AS23456
+Prefix 2001:67c:16ec::/48 from origin ASN(s) AS23456
+Prefix 2a14:7581:ff1::/48 from origin ASN(s) AS23456
+Prefix 2a0c:b641:270::/44 from origin ASN(s) AS23456
+Prefix 2001:67c:de8::/48 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:3f::/48 from origin ASN(s) AS23456
+Prefix 2a0f:85c1:25::/48 from origin ASN(s) AS23456
+Prefix 2a0b:2a07:2::/48 from origin ASN(s) AS23456
+Prefix 240a:a40f::/32 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:40::/48 from origin ASN(s) AS23456
+Prefix 240a:a399::/32 from origin ASN(s) AS23456
+Prefix 240a:a3fd::/32 from origin ASN(s) AS23456
+Prefix 240a:a3e9::/32 from origin ASN(s) AS23456
+Prefix 2602:f9ba:c1::/48 from origin ASN(s) AS23456
+Prefix 2602:f9ba:c0::/48 from origin ASN(s) AS23456
+Prefix 240a:a3f6::/32 from origin ASN(s) AS23456
+Prefix 240a:a1ba::/32 from origin ASN(s) AS23456
+Prefix 240a:a59f::/32 from origin ASN(s) AS23456
+Prefix 2620:bc:4000::/48 from origin ASN(s) AS23456
+Prefix 2a14:7dc0:520::/48 from origin ASN(s) AS23456
+Prefix 2a14:7dc0:52f::/48 from origin ASN(s) AS23456
+Prefix 2a0a:79c0:403::/48 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:41::/48 from origin ASN(s) AS23456
+Prefix 2804:71c4::/32 from origin ASN(s) AS23456
+Prefix 103.137.176.0/24 from origin ASN(s) AS23456
+Prefix 240a:ab98::/32 from origin ASN(s) AS23456
+Prefix 2a0c:b641:10b1::/48 from origin ASN(s) AS23456
+Prefix 2a0c:b641:10b0::/48 from origin ASN(s) AS23456
+Prefix 240a:a2e4::/32 from origin ASN(s) AS23456
+Prefix 2a0b:2a07:1::/48 from origin ASN(s) AS23456
+Prefix 240a:a1b2::/32 from origin ASN(s) AS23456
+Prefix 240a:aba7::/32 from origin ASN(s) AS23456
+Prefix 2a13:7cc0:1ca2::/48 from origin ASN(s) AS23456
+Prefix 203.171.116.0/24 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:42::/48 from origin ASN(s) AS23456
+Prefix 2a13:4c00:23::/48 from origin ASN(s) AS23456
+Prefix 2a02:e58::/32 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:43::/48 from origin ASN(s) AS23456
+Prefix 2a03:5840:13e::/48 from origin ASN(s) AS23456
+Prefix 2001:fd8:f52c::/46 from origin ASN(s) AS23456
+Prefix 2001:fd8:f528::/46 from origin ASN(s) AS23456
+Prefix 2001:fd8:f534::/46 from origin ASN(s) AS23456
+Prefix 2001:fd8:f530::/46 from origin ASN(s) AS23456
+Prefix 2a13:7cc0:1ca3::/48 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:45::/48 from origin ASN(s) AS23456
+Prefix 2a0b:2a07::/48 from origin ASN(s) AS23456
+Prefix 174.128.207.0/24 from origin ASN(s) AS23456
+Prefix 2a03:94a0::/32 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:46::/48 from origin ASN(s) AS23456
+Prefix 2a0c:9a40:e170::/44 from origin ASN(s) AS23456
+Prefix 2a13:7cc0:1ca4::/48 from origin ASN(s) AS23456
+Prefix 2803:1510:21::/48 from origin ASN(s) AS23456
+Prefix 2803:1510:20::/48 from origin ASN(s) AS23456
+Prefix 2803:1510:25::/48 from origin ASN(s) AS23456
+Prefix 2803:1510:23::/48 from origin ASN(s) AS23456
+Prefix 2803:1510:22::/48 from origin ASN(s) AS23456
+Prefix 2803:1510:26::/48 from origin ASN(s) AS23456
+Prefix 2001:df2:1ec0::/48 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:47::/48 from origin ASN(s) AS23456
+Prefix 2a13:4c00:24::/48 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:48::/48 from origin ASN(s) AS23456
+Prefix 2001:df2:6a40::/48 from origin ASN(s) AS23456
+Prefix 2a0f:840::/29 from origin ASN(s) AS23456
+Prefix 103.138.206.0/23 from origin ASN(s) AS23456
+Prefix 2a0f:85c1:d37::/48 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:49::/48 from origin ASN(s) AS23456
+Prefix 2a09:5ec0::/29 from origin ASN(s) AS23456
+Prefix 2a0f:85c1:ba4::/48 from origin ASN(s) AS23456
+Prefix 2a14:6f44:1e::/48 from origin ASN(s) AS23456
+Prefix 2a14:6f44:12::/48 from origin ASN(s) AS23456
+Prefix 240a:a5c3::/32 from origin ASN(s) AS23456
+Prefix 240a:a49a::/32 from origin ASN(s) AS23456
+Prefix 2a0f:4201:8000::/35 from origin ASN(s) AS23456
+Prefix 2a0c:b080::/29 from origin ASN(s) AS23456
+Prefix 2a0c:b641:be0::/48 from origin ASN(s) AS23456
+Prefix 2a14:7583:efb5::/48 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:4a::/48 from origin ASN(s) AS23456
+Prefix 240a:ab4a::/32 from origin ASN(s) AS23456
+Prefix 2405:cac0::/32 from origin ASN(s) AS23456
+Prefix 2a14:7581:ff4::/48 from origin ASN(s) AS23456
+Prefix 2a14:7581:9f51::/48 from origin ASN(s) AS23456
+Prefix 2a14:7581:9f52::/48 from origin ASN(s) AS23456
+Prefix 2a0e:b107:b13::/48 from origin ASN(s) AS23456
+Prefix 2a14:ae00:3a::/48 from origin ASN(s) AS23456
+Prefix 2001:678:124c::/48 from origin ASN(s) AS23456
+Prefix 2a0e:b107:12d4::/48 from origin ASN(s) AS23456
+Prefix 2a0e:b107:12d5::/48 from origin ASN(s) AS23456
+Prefix 2001:67c:1350::/48 from origin ASN(s) AS23456
+Prefix 2a14:7581:9f55::/48 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:4b::/48 from origin ASN(s) AS23456
+Prefix 2001:df7:8840::/48 from origin ASN(s) AS23456
+Prefix 240a:a62d::/32 from origin ASN(s) AS23456
+Prefix 240a:a64d::/32 from origin ASN(s) AS23456
+Prefix 2a0c:9a40:8851::/48 from origin ASN(s) AS23456
+Prefix 2a0c:9a40:8850::/48 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:4c::/48 from origin ASN(s) AS23456
+Prefix 240a:aa16::/32 from origin ASN(s) AS23456
+Prefix 2a14:7581:31::/48 from origin ASN(s) AS23456
+Prefix 2a14:2e80::/30 from origin ASN(s) AS23456
+Prefix 2a14:2d84::/30 from origin ASN(s) AS23456
+Prefix 2a14:2d80::/30 from origin ASN(s) AS23456
+Prefix 2a09:7c40::/30 from origin ASN(s) AS23456
+Prefix 2a04:ba04::/30 from origin ASN(s) AS23456
+Prefix 2a04:ba00::/30 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:4d::/48 from origin ASN(s) AS23456
+Prefix 2a06:de05:6361::/48 from origin ASN(s) AS23456
+Prefix 240a:a791::/32 from origin ASN(s) AS23456
+Prefix 2404:a140:29::/48 from origin ASN(s) AS23456
+Prefix 240a:abb2::/32 from origin ASN(s) AS23456
+Prefix 2001:df7:bcc0::/48 from origin ASN(s) AS23456
+Prefix 240a:a5be::/32 from origin ASN(s) AS23456
+Prefix 240a:a686::/32 from origin ASN(s) AS23456
+Prefix 2a06:de05:610e::/48 from origin ASN(s) AS23456
+Prefix 2a06:de05:6194::/48 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:4e::/48 from origin ASN(s) AS23456
+Prefix 2a13:4c00:25::/48 from origin ASN(s) AS23456
+Prefix 2a06:de05:62f9::/48 from origin ASN(s) AS23456
+Prefix 2a0a:6044:a940::/48 from origin ASN(s) AS23456
+Prefix 2a09:3f00:7000::/40 from origin ASN(s) AS23456
+Prefix 2a14:c380:1800::/40 from origin ASN(s) AS23456
+Prefix 2a13:7cc0:1db0::/48 from origin ASN(s) AS23456
+Prefix 2a13:7cc0:3bb0::/48 from origin ASN(s) AS23456
+Prefix 2a13:7cc0:4ab0::/48 from origin ASN(s) AS23456
+Prefix 2a06:a001:a07d::/48 from origin ASN(s) AS23456
+Prefix 2a13:7cc0:1da1::/48 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:50::/48 from origin ASN(s) AS23456
+Prefix 2001:df1:fb40::/48 from origin ASN(s) AS23456
+Prefix 2602:fbcf:d3::/48 from origin ASN(s) AS23456
+Prefix 2602:fbcf:df::/48 from origin ASN(s) AS23456
+Prefix 2602:f542:ae::/48 from origin ASN(s) AS23456
+Prefix 2405:c9c0:2900::/40 from origin ASN(s) AS23456
+Prefix 2405:c9c0:294::/48 from origin ASN(s) AS23456
+Prefix 2405:c9c0:290::/48 from origin ASN(s) AS23456
+Prefix 2405:c9c0:29::/48 from origin ASN(s) AS23456
+Prefix 2a0a:79c0:1203::/48 from origin ASN(s) AS23456
+Prefix 2a13:7cc0:2fa1::/48 from origin ASN(s) AS23456
+Prefix 2a13:7cc0:2fb0::/48 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:51::/48 from origin ASN(s) AS23456
+Prefix 203.161.29.0/24 from origin ASN(s) AS23456
+Prefix 2804:4898:8000::/34 from origin ASN(s) AS23456
+Prefix 2804:4898:c000::/34 from origin ASN(s) AS23456
+Prefix 2804:4898:8000::/33 from origin ASN(s) AS23456
+Prefix 2804:4898::/32 from origin ASN(s) AS23456
+Prefix 2804:4898::/34 from origin ASN(s) AS23456
+Prefix 2804:4898::/33 from origin ASN(s) AS23456
+Prefix 2804:4898:4000::/34 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:52::/48 from origin ASN(s) AS23456
+Prefix 2a13:7cc0:2ea1::/48 from origin ASN(s) AS23456
+Prefix 2a13:7cc0:2eb0::/48 from origin ASN(s) AS23456
+Prefix 2a12:e82::/32 from origin ASN(s) AS23456
+Prefix 2a12:e87::/32 from origin ASN(s) AS23456
+Prefix 2a12:bc86::/32 from origin ASN(s) AS23456
+Prefix 2a12:d800::/32 from origin ASN(s) AS23456
+Prefix 2a11:7d04::/32 from origin ASN(s) AS23456
+Prefix 2a0d:e247::/32 from origin ASN(s) AS23456
+Prefix 2a11:77c2::/32 from origin ASN(s) AS23456
+Prefix 2a11:7d02::/32 from origin ASN(s) AS23456
+Prefix 2a07:b1c0::/29 from origin ASN(s) AS23456
+Prefix 2a03:b900::/32 from origin ASN(s) AS23456
+Prefix 2a13:f087::/32 from origin ASN(s) AS23456
+Prefix 2a13:3d80::/48 from origin ASN(s) AS23456
+Prefix 2a13:3d80:8000::/33 from origin ASN(s) AS23456
+Prefix 2a13:3d80::/29 from origin ASN(s) AS23456
+Prefix 2a13:3d83::/32 from origin ASN(s) AS23456
+Prefix 2a13:3d84::/30 from origin ASN(s) AS23456
+Prefix 2a13:3d82::/32 from origin ASN(s) AS23456
+Prefix 2a13:f083::/32 from origin ASN(s) AS23456
+Prefix 2a13:f085::/32 from origin ASN(s) AS23456
+Prefix 2a13:f086::/32 from origin ASN(s) AS23456
+Prefix 2a0c:a9c7:7616::/48 from origin ASN(s) AS23456
+Prefix 2a0f:c084::/32 from origin ASN(s) AS23456
+Prefix 2a12:cc02::/32 from origin ASN(s) AS23456
+Prefix 2001:678:9e8::/48 from origin ASN(s) AS23456
+Prefix 2001:678:b9c::/48 from origin ASN(s) AS23456
+Prefix 2a0c:9380::/29 from origin ASN(s) AS23456
+Prefix 2a0c:9300::/48 from origin ASN(s) AS23456
+Prefix 2a0c:9301::/48 from origin ASN(s) AS23456
+Prefix 2a13:d201:5::/48 from origin ASN(s) AS23456
+Prefix 2a11:6bc2::/32 from origin ASN(s) AS23456
+Prefix 2a11:8f84::/32 from origin ASN(s) AS23456
+Prefix 2a11:fb44::/32 from origin ASN(s) AS23456
+Prefix 2a11:66c0::/32 from origin ASN(s) AS23456
+Prefix 2a0f:c082::/32 from origin ASN(s) AS23456
+Prefix 2a0f:b4c4::/32 from origin ASN(s) AS23456
+Prefix 2a0f:3100::/32 from origin ASN(s) AS23456
+Prefix 2a11:8302::/32 from origin ASN(s) AS23456
+Prefix 2a0f:b4c7::/32 from origin ASN(s) AS23456
+Prefix 2a0e:5384::/32 from origin ASN(s) AS23456
+Prefix 2a12:3bc1::/32 from origin ASN(s) AS23456
+Prefix 2a0d:fcc4::/32 from origin ASN(s) AS23456
+Prefix 2a14:7b83::/32 from origin ASN(s) AS23456
+Prefix 2a09:a503::/32 from origin ASN(s) AS23456
+Prefix 2a14:a406::/32 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:53::/48 from origin ASN(s) AS23456
+Prefix 240a:ab9b::/32 from origin ASN(s) AS23456
+Prefix 2a13:4c00:26::/48 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:54::/48 from origin ASN(s) AS23456
+Prefix 2406:20c0::/32 from origin ASN(s) AS23456
+Prefix 2406:7540:1800::/48 from origin ASN(s) AS23456
+Prefix 2403:6380:36::/48 from origin ASN(s) AS23456
+Prefix 115.172.46.0/23 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:55::/48 from origin ASN(s) AS23456
+Prefix 240a:aa74::/32 from origin ASN(s) AS23456
+Prefix 202.91.31.0/24 from origin ASN(s) AS23456
+Prefix 202.91.30.0/24 from origin ASN(s) AS23456
+Prefix 103.145.43.0/24 from origin ASN(s) AS23456
+Prefix 2a06:9801:1561::/48 from origin ASN(s) AS23456
+Prefix 240a:a57d::/32 from origin ASN(s) AS23456
+Prefix 240a:a396::/32 from origin ASN(s) AS23456
+Prefix 240a:a4b8::/32 from origin ASN(s) AS23456
+Prefix 2a10:9902:732::/48 from origin ASN(s) AS23456
+Prefix 2a07:e000:50::/44 from origin ASN(s) AS23456
+Prefix 2001:df7:f340::/48 from origin ASN(s) AS23456
+Prefix 2a09:3f00:3202::/48 from origin ASN(s) AS23456
+Prefix 2a06:a000:1300::/40 from origin ASN(s) AS23456
+Prefix 2001:67c:112c::/48 from origin ASN(s) AS23456
+Prefix 103.205.57.0/24 from origin ASN(s) AS23456
+Prefix 2a0b:4e07:200e::/48 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:57::/48 from origin ASN(s) AS23456
+Prefix 2602:fef4:600::/48 from origin ASN(s) AS23456
+Prefix 2a0b:4e07:300::/44 from origin ASN(s) AS23456
+Prefix 2a0a:6044:aca2::/48 from origin ASN(s) AS23456
+Prefix 2405:cc40::/32 from origin ASN(s) AS23456
+Prefix 2001:678:13cc::/48 from origin ASN(s) AS23456
+Prefix 2a0e:97c4:a730::/48 from origin ASN(s) AS23456
+Prefix 2803:4630::/32 from origin ASN(s) AS23456
+Prefix 2a0e:4007:22f::/48 from origin ASN(s) AS23456
+Prefix 2a0e:4007:22e::/48 from origin ASN(s) AS23456
+Prefix 2a0e:4007:22c::/47 from origin ASN(s) AS23456
+Prefix 2a0e:4007:228::/46 from origin ASN(s) AS23456
+Prefix 2a0e:4007:220::/45 from origin ASN(s) AS23456
+Prefix 2a0e:4001:900::/40 from origin ASN(s) AS23456
+Prefix 2602:fbe7::/48 from origin ASN(s) AS23456
+Prefix 2602:808:1000::/40 from origin ASN(s) AS23456
+Prefix 2a0f:6284:d00::/44 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:58::/48 from origin ASN(s) AS23456
+Prefix 2a0b:1d44:1000::/36 from origin ASN(s) AS23456
+Prefix 2a0b:1d44:2000::/36 from origin ASN(s) AS23456
+Prefix 2a0b:1d44:3000::/36 from origin ASN(s) AS23456
+Prefix 2a0b:1d44:4000::/36 from origin ASN(s) AS23456
+Prefix 2a0b:1d44:5000::/36 from origin ASN(s) AS23456
+Prefix 2001:df4:5880::/48 from origin ASN(s) AS23456
+Prefix 2602:2f8:2::/48 from origin ASN(s) AS23456
+Prefix 2a05:dfc3:f777::/48 from origin ASN(s) AS23456
+Prefix 2a06:9801:352c::/48 from origin ASN(s) AS23456
+Prefix 2602:2a8:838::/48 from origin ASN(s) AS23456
+Prefix 2402:9d80:423::/48 from origin ASN(s) AS23456
+Prefix 2402:9d80:422::/48 from origin ASN(s) AS23456
+Prefix 2402:9d80:421::/48 from origin ASN(s) AS23456
+Prefix 2402:9d80:420::/48 from origin ASN(s) AS23456
+Prefix 2402:9d80:41f::/48 from origin ASN(s) AS23456
+Prefix 2402:9d80:41e::/48 from origin ASN(s) AS23456
+Prefix 2402:9d80:41d::/48 from origin ASN(s) AS23456
+Prefix 2402:9d80:41c::/48 from origin ASN(s) AS23456
+Prefix 2402:9d80:41b::/48 from origin ASN(s) AS23456
+Prefix 2402:9d80:41a::/48 from origin ASN(s) AS23456
+Prefix 2402:9d80:419::/48 from origin ASN(s) AS23456
+Prefix 2402:9d80:418::/48 from origin ASN(s) AS23456
+Prefix 2402:9d80:42f::/48 from origin ASN(s) AS23456
+Prefix 2402:9d80:42e::/48 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:59::/48 from origin ASN(s) AS23456
+Prefix 2401:8360:a400::/48 from origin ASN(s) AS23456
+Prefix 2402:4d20::/48 from origin ASN(s) AS23456
+Prefix 2405:a280:34::/48 from origin ASN(s) AS23456
+Prefix 2001:678:388::/48 from origin ASN(s) AS23456
+Prefix 2a13:b487:1110::/48 from origin ASN(s) AS23456
+Prefix 2001:df4:8340::/48 from origin ASN(s) AS23456
+Prefix 2a13:4c00:27::/48 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:5a::/48 from origin ASN(s) AS23456
+Prefix 2a13:b487:1109::/48 from origin ASN(s) AS23456
+Prefix 2a05:b00::/29 from origin ASN(s) AS23456
+Prefix 2a14:6f44:11::/48 from origin ASN(s) AS23456
+Prefix 2602:f92a:a000::/40 from origin ASN(s) AS23456
+Prefix 2a06:9801:3a11::/48 from origin ASN(s) AS23456
+Prefix 2a06:9801:3a00::/48 from origin ASN(s) AS23456
+Prefix 2406:840:cc00::/40 from origin ASN(s) AS23456
+Prefix 2804:5d38::/32 from origin ASN(s) AS23456
+Prefix 2804:724c::/32 from origin ASN(s) AS23456
+Prefix 2406:840:881::/48 from origin ASN(s) AS23456
+Prefix 2804:6b5c::/32 from origin ASN(s) AS23456
+Prefix 2804:85b8:8000::/34 from origin ASN(s) AS23456
+Prefix 2001:678:12b4::/48 from origin ASN(s) AS23456
+Prefix 2602:81c:130d::/48 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:5b::/48 from origin ASN(s) AS23456
+Prefix 2a13:a5c3:f2da::/48 from origin ASN(s) AS23456
+Prefix 2a13:b487:1101::/48 from origin ASN(s) AS23456
+Prefix 2a13:b487:1102::/48 from origin ASN(s) AS23456
+Prefix 2a13:b487:1104::/48 from origin ASN(s) AS23456
+Prefix 2a13:b487:1106::/48 from origin ASN(s) AS23456
+Prefix 2a13:b487:1107::/48 from origin ASN(s) AS23456
+Prefix 2a06:9801:3a13::/48 from origin ASN(s) AS23456
+Prefix 2a0c:b641:fc0::/44 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:5c::/48 from origin ASN(s) AS23456
+Prefix 2a0f:85c1:cce::/48 from origin ASN(s) AS23456
+Prefix 2a0c:b641:223::/48 from origin ASN(s) AS23456
+Prefix 2403:140:ff56::/48 from origin ASN(s) AS23456
+Prefix 2a14:7580:df0::/48 from origin ASN(s) AS23456
+Prefix 2a14:6f42:3120::/48 from origin ASN(s) AS23456
+Prefix 2804:3098::/32 from origin ASN(s) AS23456
+Prefix 2a0f:85c1:e3b::/48 from origin ASN(s) AS23456
+Prefix 2804:3098:a0::/44 from origin ASN(s) AS23456
+Prefix 2804:3098:9f::/48 from origin ASN(s) AS23456
+Prefix 2804:3098:c0::/44 from origin ASN(s) AS23456
+Prefix 2a14:c380:32::/48 from origin ASN(s) AS23456
+Prefix 2400:61e0:e::/48 from origin ASN(s) AS23456
+Prefix 2400:61e0:4::/48 from origin ASN(s) AS23456
+Prefix 2400:61e0:a::/48 from origin ASN(s) AS23456
+Prefix 2400:61e0:7::/48 from origin ASN(s) AS23456
+Prefix 2400:61e0:3::/48 from origin ASN(s) AS23456
+Prefix 2400:61e0:2::/48 from origin ASN(s) AS23456
+Prefix 2400:61e0:b::/48 from origin ASN(s) AS23456
+Prefix 2400:61e0:6::/48 from origin ASN(s) AS23456
+Prefix 2400:61e0:f::/48 from origin ASN(s) AS23456
+Prefix 2400:61e0:1::/48 from origin ASN(s) AS23456
+Prefix 2400:61e0::/48 from origin ASN(s) AS23456
+Prefix 2400:61e0:5::/48 from origin ASN(s) AS23456
+Prefix 2a14:b00:2::/48 from origin ASN(s) AS23456
+Prefix 2a14:b00::/48 from origin ASN(s) AS23456
+Prefix 2a14:b00:17::/48 from origin ASN(s) AS23456
+Prefix 2a14:b00:1::/48 from origin ASN(s) AS23456
+Prefix 2a14:b01::/32 from origin ASN(s) AS23456
+Prefix 240a:a66d::/32 from origin ASN(s) AS23456
+Prefix 2a0b:4e07:63ff::/48 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:5d::/48 from origin ASN(s) AS23456
+Prefix 2a0b:4e07:d8::/48 from origin ASN(s) AS23456
+Prefix 2a14:7580:fffa::/48 from origin ASN(s) AS23456
+Prefix 240a:aa85::/32 from origin ASN(s) AS23456
+Prefix 2a0d:b287:dad0::/44 from origin ASN(s) AS23456
+Prefix 2a14:7584:6000::/36 from origin ASN(s) AS23456
+Prefix 2a0f:1cc5:4702::/48 from origin ASN(s) AS23456
+Prefix 240a:a380::/32 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:5e::/48 from origin ASN(s) AS23456
+Prefix 2404:4580:1f::/48 from origin ASN(s) AS23456
+Prefix 2406:9d40:200::/40 from origin ASN(s) AS23456
+Prefix 2405:4440:b000::/36 from origin ASN(s) AS23456
+Prefix 2804:4cc4:8000::/33 from origin ASN(s) AS23456
+Prefix 2804:4cc4::/33 from origin ASN(s) AS23456
+Prefix 240a:a4d1::/32 from origin ASN(s) AS23456
+Prefix 240a:ab0f::/32 from origin ASN(s) AS23456
+Prefix 2401:d160::/32 from origin ASN(s) AS23456
+Prefix 2401:d160:a000::/36 from origin ASN(s) AS23456
+Prefix 2401:d160:2000::/36 from origin ASN(s) AS23456
+Prefix 2401:d160:1000::/36 from origin ASN(s) AS23456
+Prefix 2a14:4386::/32 from origin ASN(s) AS23456
+Prefix 2a14:4385::/32 from origin ASN(s) AS23456
+Prefix 2a13:3304::/32 from origin ASN(s) AS23456
+Prefix 2a04:a384::/32 from origin ASN(s) AS23456
+Prefix 2804:67a4:fe00::/40 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:5f::/48 from origin ASN(s) AS23456
+Prefix 2a12:5240:1::/48 from origin ASN(s) AS23456
+Prefix 2a12:5240::/48 from origin ASN(s) AS23456
+Prefix 2a12:5240::/47 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:60::/48 from origin ASN(s) AS23456
+Prefix 2602:f2f3::/40 from origin ASN(s) AS23456
+Prefix 2a06:a004:ff04::/48 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:61::/48 from origin ASN(s) AS23456
+Prefix 2602:f3cb::/36 from origin ASN(s) AS23456
+Prefix 2001:67c:228c::/48 from origin ASN(s) AS23456
+Prefix 2a14:67c1:b589::/48 from origin ASN(s) AS23456
+Prefix 2a06:de05:63d7::/48 from origin ASN(s) AS23456
+Prefix 2a14:7dc0:516::/48 from origin ASN(s) AS23456
+Prefix 2a14:67c3:168a::/48 from origin ASN(s) AS23456
+Prefix 197.251.240.0/24 from origin ASN(s) AS64513
+Prefix 102.176.65.0/24 from origin ASN(s) AS64513
+Prefix 2a06:de05:608c::/48 from origin ASN(s) AS23456
+Prefix 2a06:de05:628e::/48 from origin ASN(s) AS23456
+Prefix 2804:3970:4000::/34 from origin ASN(s) AS23456
+Prefix 2001:67c:1948::/48 from origin ASN(s) AS23456
+Prefix 2a06:de05:61aa::/48 from origin ASN(s) AS23456
+Prefix 2a06:de05:6061::/48 from origin ASN(s) AS23456
+Prefix 2803:b950::/32 from origin ASN(s) AS23456
+Prefix 2001:3786:3798::/48 from origin ASN(s) AS23456
+Prefix 2001:3786:2099::/48 from origin ASN(s) AS23456
+Prefix 2a00:5542:2001::/48 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:63::/48 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:64::/48 from origin ASN(s) AS23456
+Prefix 2a14:f00:1001::/48 from origin ASN(s) AS23456
+Prefix 2a12:bec4:1b33::/48 from origin ASN(s) AS23456
+Prefix 2406:840:710::/48 from origin ASN(s) AS23456
+Prefix 2804:4850::/32 from origin ASN(s) AS23456
+Prefix 2602:f215:fd::/48 from origin ASN(s) AS23456
+Prefix 2804:3c90:b8::/48 from origin ASN(s) AS23456
+Prefix 2804:3c90:3b80::/42 from origin ASN(s) AS23456
+Prefix 2602:feda:190::/44 from origin ASN(s) AS23456
+Prefix 2a0e:8f02:10ff::/48 from origin ASN(s) AS23456
+Prefix 2a0e:8f02:1027::/48 from origin ASN(s) AS23456
+Prefix 2a0e:8f02:10f3::/48 from origin ASN(s) AS23456
+Prefix 2a0a:6040:98fe::/48 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:65::/48 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:66::/48 from origin ASN(s) AS23456
+Prefix 2a13:4c00:29::/48 from origin ASN(s) AS23456
+Prefix 2a0a:6041::/32 from origin ASN(s) AS23456
+Prefix 2a14:7581:5700::/40 from origin ASN(s) AS23456
+Prefix 2a01:ffc6:cafe::/48 from origin ASN(s) AS23456
+Prefix 2a01:ffc6:c0c0::/48 from origin ASN(s) AS23456
+Prefix 2a07:54c1:2112::/48 from origin ASN(s) AS23456
+Prefix 2a0a:3e45:b00b::/48 from origin ASN(s) AS23456
+Prefix 2401:1040:402::/48 from origin ASN(s) AS23456
+Prefix 2401:1040:401::/48 from origin ASN(s) AS23456
+Prefix 2400:dc20:f200::/40 from origin ASN(s) AS23456
+Prefix 2400:dc20:1000::/36 from origin ASN(s) AS23456
+Prefix 2400:dc20:f000::/36 from origin ASN(s) AS23456
+Prefix 2400:dc20:f600::/39 from origin ASN(s) AS23456
+Prefix 2400:dc20::/36 from origin ASN(s) AS23456
+Prefix 2400:dc20:fe00::/39 from origin ASN(s) AS23456
+Prefix 2400:dc20:f800::/37 from origin ASN(s) AS23456
+Prefix 2400:dc20:f000::/38 from origin ASN(s) AS23456
+Prefix 2400:dc20:f800::/39 from origin ASN(s) AS23456
+Prefix 2400:dc20:f900::/40 from origin ASN(s) AS23456
+Prefix 2400:dc20::/32 from origin ASN(s) AS23456
+Prefix 2400:dc20:f400::/38 from origin ASN(s) AS23456
+Prefix 2400:dc20:fa00::/40 from origin ASN(s) AS23456
+Prefix 2400:dc20:f800::/40 from origin ASN(s) AS23456
+Prefix 2400:dc20:3000::/36 from origin ASN(s) AS23456
+Prefix 2400:dc20:f000::/40 from origin ASN(s) AS23456
+Prefix 2400:dc20:e000::/36 from origin ASN(s) AS23456
+Prefix 2400:dc20:f000::/39 from origin ASN(s) AS23456
+Prefix 2400:dc20:f800::/38 from origin ASN(s) AS23456
+Prefix 2400:dc20:f100::/40 from origin ASN(s) AS23456
+Prefix 2400:dc20:4000::/36 from origin ASN(s) AS23456
+Prefix 2400:dc20:f600::/40 from origin ASN(s) AS23456
+Prefix 2400:dc20:8000::/36 from origin ASN(s) AS23456
+Prefix 2400:dc20:fe00::/40 from origin ASN(s) AS23456
+Prefix 2400:dc20:a000::/36 from origin ASN(s) AS23456
+Prefix 2400:dc20:6000::/36 from origin ASN(s) AS23456
+Prefix 2400:dc20:fc00::/38 from origin ASN(s) AS23456
+Prefix 2400:dc20:7000::/36 from origin ASN(s) AS23456
+Prefix 2400:dc20:fb00::/40 from origin ASN(s) AS23456
+Prefix 2400:dc20:ff00::/40 from origin ASN(s) AS23456
+Prefix 2400:dc20:f200::/39 from origin ASN(s) AS23456
+Prefix 2400:dc20:f000::/37 from origin ASN(s) AS23456
+Prefix 2400:dc20:f400::/39 from origin ASN(s) AS23456
+Prefix 2400:dc20:fc00::/39 from origin ASN(s) AS23456
+Prefix 2400:dc20:9000::/36 from origin ASN(s) AS23456
+Prefix 2400:dc20:f700::/40 from origin ASN(s) AS23456
+Prefix 2400:dc20:fd00::/40 from origin ASN(s) AS23456
+Prefix 2400:dc20:2000::/36 from origin ASN(s) AS23456
+Prefix 2400:dc20:f400::/40 from origin ASN(s) AS23456
+Prefix 2400:dc20:fa00::/39 from origin ASN(s) AS23456
+Prefix 2400:dc20:f300::/40 from origin ASN(s) AS23456
+Prefix 2400:dc20:d000::/36 from origin ASN(s) AS23456
+Prefix 2400:dc20:fc00::/40 from origin ASN(s) AS23456
+Prefix 2400:dc20:5000::/36 from origin ASN(s) AS23456
+Prefix 2400:dc20:1003::/48 from origin ASN(s) AS23456
+Prefix 2400:dc20:c000::/36 from origin ASN(s) AS23456
+Prefix 2400:dc20:f500::/40 from origin ASN(s) AS23456
+Prefix 2400:dc20:b000::/36 from origin ASN(s) AS23456
+Prefix 2402:68c0:a000::/36 from origin ASN(s) AS23456
+Prefix 2402:68c0:9000::/36 from origin ASN(s) AS23456
+Prefix 2401:1040:8100::/40 from origin ASN(s) AS23456
+Prefix 2401:1040:103::/48 from origin ASN(s) AS23456
+Prefix 2401:1040:100::/48 from origin ASN(s) AS23456
+Prefix 2401:1040:101::/48 from origin ASN(s) AS23456
+Prefix 2401:1040::/48 from origin ASN(s) AS23456
+Prefix 2401:1040:1::/48 from origin ASN(s) AS23456
+Prefix 2401:1040:2::/48 from origin ASN(s) AS23456
+Prefix 2401:1040:102::/48 from origin ASN(s) AS23456
+Prefix 2401:1040:309::/48 from origin ASN(s) AS23456
+Prefix 2401:1040:301::/48 from origin ASN(s) AS23456
+Prefix 2401:1040:3::/48 from origin ASN(s) AS23456
+Prefix 2001:df1:1c80::/48 from origin ASN(s) AS23456
+Prefix 2001:df3:780::/48 from origin ASN(s) AS23456
+Prefix 240a:a096::/32 from origin ASN(s) AS23456
+Prefix 160.32.184.0/23 from origin ASN(s) AS23456
+Prefix 2a00:f8c0::/32 from origin ASN(s) AS23456
+Prefix 2a0b:5dc0::/29 from origin ASN(s) AS23456
+Prefix 2804:3928:c000::/34 from origin ASN(s) AS23456
+Prefix 2804:3768::/33 from origin ASN(s) AS23456
+Prefix 160.32.188.0/23 from origin ASN(s) AS23456
+Prefix 240a:a0b6::/32 from origin ASN(s) AS23456
+Prefix 240a:a22c::/32 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:67::/48 from origin ASN(s) AS23456
+Prefix 103.226.218.0/24 from origin ASN(s) AS23456
+Prefix 2a0f:1cc5:1907::/48 from origin ASN(s) AS23456
+Prefix 2a0f:b240:d2::/48 from origin ASN(s) AS23456
+Prefix 2a0f:1cc5:6423::/48 from origin ASN(s) AS23456
+Prefix 2a13:a5c7:254d::/48 from origin ASN(s) AS23456
+Prefix 103.122.55.0/24 from origin ASN(s) AS23456
+Prefix 2401:9640:a000::/37 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:6a::/48 from origin ASN(s) AS23456
+Prefix 2a06:41::/40 from origin ASN(s) AS23456
+Prefix 2403:44c0:1::/48 from origin ASN(s) AS23456
+Prefix 2a03:5840:f4::/48 from origin ASN(s) AS23456
+Prefix 2a0f:1cc5:2610::/45 from origin ASN(s) AS23456
+Prefix 2406:840:c68::/48 from origin ASN(s) AS23456
+Prefix 2602:f9ba:600::/40 from origin ASN(s) AS23456
+Prefix 2a0f:85c1:8b5::/48 from origin ASN(s) AS23456
+Prefix 2a0b:4e07:8::/46 from origin ASN(s) AS23456
+Prefix 2a0a:79c7:f001::/48 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:6b::/48 from origin ASN(s) AS23456
+Prefix 2a14:c380:190::/44 from origin ASN(s) AS23456
+Prefix 2803:fb30::/32 from origin ASN(s) AS23456
+Prefix 2403:cfc0:1150::/44 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:6c::/48 from origin ASN(s) AS23456
+Prefix 2a0e:97c0:6c8::/48 from origin ASN(s) AS23456
+Prefix 2a0e:97c0:6c9::/48 from origin ASN(s) AS23456
+Prefix 2a0e:97c0:6c2::/48 from origin ASN(s) AS23456
+Prefix 2a0e:97c0:6c3::/48 from origin ASN(s) AS23456
+Prefix 2a0e:97c0:6c0::/44 from origin ASN(s) AS23456
+Prefix 2a0e:97c0:6c1::/48 from origin ASN(s) AS23456
+Prefix 2a0e:97c0:6c6::/48 from origin ASN(s) AS23456
+Prefix 2a0e:97c0:6c7::/48 from origin ASN(s) AS23456
+Prefix 2a0e:97c0:6c4::/48 from origin ASN(s) AS23456
+Prefix 2a0e:97c0:6c5::/48 from origin ASN(s) AS23456
+Prefix 2a10:fa81:2400::/40 from origin ASN(s) AS23456
+Prefix 2a05:dfc3:fe17::/48 from origin ASN(s) AS23456
+Prefix 2a10:9902:73f::/48 from origin ASN(s) AS23456
+Prefix 2a10:9902:733::/48 from origin ASN(s) AS23456
+Prefix 2a0c:f587:ffff::/48 from origin ASN(s) AS23456
+Prefix 2a0c:f587:fffe::/48 from origin ASN(s) AS23456
+Prefix 2a13:4c00:2a::/48 from origin ASN(s) AS23456
+Prefix 2a01:e281:aafa::/48 from origin ASN(s) AS23456
+Prefix 2a01:e281:aaf9::/48 from origin ASN(s) AS23456
+Prefix 2a01:e281:aafd::/48 from origin ASN(s) AS23456
+Prefix 2a01:e281:aafb::/48 from origin ASN(s) AS23456
+Prefix 2a06:a005:4b2::/48 from origin ASN(s) AS23456
+Prefix 2a01:e281:aaff::/48 from origin ASN(s) AS23456
+Prefix 2a01:e281:aafe::/48 from origin ASN(s) AS23456
+Prefix 2a01:e281:aafc::/48 from origin ASN(s) AS23456
+Prefix 2804:585c::/33 from origin ASN(s) AS23456
+Prefix 2a05:dfc3:fe05::/48 from origin ASN(s) AS23456
+Prefix 2a05:dfc3:fe06::/48 from origin ASN(s) AS23456
+Prefix 2a05:dfc3:fe11::/48 from origin ASN(s) AS23456
+Prefix 2602:f573:3::/48 from origin ASN(s) AS23456
+Prefix 2a05:dfc3:fefe::/48 from origin ASN(s) AS23456
+Prefix 2a14:7586::/36 from origin ASN(s) AS23456
+Prefix 2a05:dfc3:fe22::/48 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:6d::/48 from origin ASN(s) AS23456
+Prefix 2a05:dfc3:fe30::/48 from origin ASN(s) AS23456
+Prefix 2a0a:79c7:fdfe::/48 from origin ASN(s) AS23456
+Prefix 2a07:54c1:c31a::/48 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:6e::/48 from origin ASN(s) AS23456
+Prefix 240a:a4ef::/32 from origin ASN(s) AS23456
+Prefix 240a:aa6b::/32 from origin ASN(s) AS23456
+Prefix 240a:a1f1::/32 from origin ASN(s) AS23456
+Prefix 240a:a5d2::/32 from origin ASN(s) AS23456
+Prefix 2a05:dfc3:fe00::/48 from origin ASN(s) AS23456
+Prefix 2a06:9801:3d00::/40 from origin ASN(s) AS23456
+Prefix 2a0f:b240:7d00::/40 from origin ASN(s) AS23456
+Prefix 2a0b:4e07:b34::/46 from origin ASN(s) AS23456
+Prefix 2a14:6782:6::/48 from origin ASN(s) AS23456
+Prefix 240a:a3a8::/32 from origin ASN(s) AS23456
+Prefix 2a0f:6280:2d04::/46 from origin ASN(s) AS23456
+Prefix 2a0f:6280:2d02::/47 from origin ASN(s) AS23456
+Prefix 2a0f:6280:2d01::/48 from origin ASN(s) AS23456
+Prefix 2a05:dfc3:fe30::/47 from origin ASN(s) AS23456
+Prefix 2a13:7cc0:1aa1::/48 from origin ASN(s) AS23456
+Prefix 2a05:dfc3:fe32::/48 from origin ASN(s) AS23456
+Prefix 2a05:dfc3:fe31::/48 from origin ASN(s) AS23456
+Prefix 2a0f:b240:f00::/48 from origin ASN(s) AS23456
+Prefix 2a07:1980:2a::/48 from origin ASN(s) AS23456
+Prefix 2001:df7:a440::/48 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:70::/48 from origin ASN(s) AS23456
+Prefix 240a:ab44::/32 from origin ASN(s) AS23456
+Prefix 2620:36:2000::/48 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:71::/48 from origin ASN(s) AS23456
+Prefix 103.123.112.0/24 from origin ASN(s) AS23456
+Prefix 103.123.113.0/24 from origin ASN(s) AS23456
+Prefix 2a0c:9a40:8be0::/44 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:72::/48 from origin ASN(s) AS23456
+Prefix 240a:a6ed::/32 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:73::/48 from origin ASN(s) AS23456
+Prefix 2a0f:85c1:884::/48 from origin ASN(s) AS23456
+Prefix 2a0b:4e07:c25::/48 from origin ASN(s) AS23456
+Prefix 2804:7a24::/33 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:74::/48 from origin ASN(s) AS23456
+Prefix 2001:678:888::/48 from origin ASN(s) AS23456
+Prefix 2a06:9801:8c::/48 from origin ASN(s) AS23456
+Prefix 2a14:47c0:e007::/48 from origin ASN(s) AS23456
+Prefix 203.212.29.0/24 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:75::/48 from origin ASN(s) AS23456
+Prefix 2a01:e281:aac4::/48 from origin ASN(s) AS23456
+Prefix 2a06:a005:4b3::/48 from origin ASN(s) AS23456
+Prefix 2a01:e281:aac3::/48 from origin ASN(s) AS23456
+Prefix 2a01:e281:aac2::/48 from origin ASN(s) AS23456
+Prefix 2a01:e281:aac1::/48 from origin ASN(s) AS23456
+Prefix 2804:10d8::/32 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:76::/48 from origin ASN(s) AS23456
+Prefix 2a0e:4002:4002::/48 from origin ASN(s) AS23456
+Prefix 2a0b:4e07:2c::/48 from origin ASN(s) AS23456
+Prefix 2a0e:4007:de00::/40 from origin ASN(s) AS23456
+Prefix 2001:df1:55c0::/48 from origin ASN(s) AS23456
+Prefix 2001:df0:e280::/48 from origin ASN(s) AS23456
+Prefix 2a0d:d940:80::/44 from origin ASN(s) AS23456
+Prefix 2a0d:d940:2014::/48 from origin ASN(s) AS23456
+Prefix 2001:678:a90::/48 from origin ASN(s) AS23456
+Prefix 103.125.140.0/23 from origin ASN(s) AS23456
+Prefix 103.125.140.0/24 from origin ASN(s) AS23456
+Prefix 103.125.141.0/24 from origin ASN(s) AS23456
+Prefix 103.125.142.0/23 from origin ASN(s) AS23456
+Prefix 2406:c7c0::/32 from origin ASN(s) AS23456
+Prefix 2804:5ac8:e000::/35 from origin ASN(s) AS23456
+Prefix 2a14:47c0:100::/48 from origin ASN(s) AS23456
+Prefix 2a14:47c0:e::/48 from origin ASN(s) AS23456
+Prefix 2a14:47c0:3::/48 from origin ASN(s) AS23456
+Prefix 2a14:47c0:101::/48 from origin ASN(s) AS23456
+Prefix 240a:a4f4::/32 from origin ASN(s) AS23456
+Prefix 2a14:7583:ef53::/48 from origin ASN(s) AS23456
+Prefix 2a05:dfc2:1::/48 from origin ASN(s) AS23456
+Prefix 2a12:a180::/29 from origin ASN(s) AS23456
+Prefix 2a07:2486:e000::/36 from origin ASN(s) AS23456
+Prefix 240a:a5fb::/32 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:77::/48 from origin ASN(s) AS23456
+Prefix 2a14:47c0:fe01::/48 from origin ASN(s) AS23456
+Prefix 2a14:47c0:2::/48 from origin ASN(s) AS23456
+Prefix 2a14:47c0:f::/48 from origin ASN(s) AS23456
+Prefix 2a14:47c0:1::/48 from origin ASN(s) AS23456
+Prefix 2a14:47c0:e003::/48 from origin ASN(s) AS23456
+Prefix 240a:a0b9::/32 from origin ASN(s) AS23456
+Prefix 2a09:54c3:a1f1::/48 from origin ASN(s) AS23456
+Prefix 2a06:1283:bd41::/48 from origin ASN(s) AS23456
+Prefix 2a14:6781:1400::/46 from origin ASN(s) AS23456
+Prefix 2a14:7583:ef51::/48 from origin ASN(s) AS23456
+Prefix 2a0f:b240:7800::/48 from origin ASN(s) AS23456
+Prefix 2a14:47c0:e002::/48 from origin ASN(s) AS23456
+Prefix 2a14:47c0:e047::/48 from origin ASN(s) AS23456
+Prefix 2a14:47c0:e0ff::/48 from origin ASN(s) AS23456
+Prefix 2a14:47c0:e099::/48 from origin ASN(s) AS23456
+Prefix 2407:41c0:12::/48 from origin ASN(s) AS23456
+Prefix 2407:41c0:11::/48 from origin ASN(s) AS23456
+Prefix 2407:41c0:10::/48 from origin ASN(s) AS23456
+Prefix 2407:41c0::/32 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:78::/48 from origin ASN(s) AS23456
+Prefix 2a0c:b641:90b::/48 from origin ASN(s) AS23456
+Prefix 2001:df6:7480::/48 from origin ASN(s) AS23456
+Prefix 240a:a68c::/32 from origin ASN(s) AS23456
+Prefix 2a06:a005:4b4::/48 from origin ASN(s) AS23456
+Prefix 240a:a4af::/32 from origin ASN(s) AS23456
+Prefix 240a:a3f9::/32 from origin ASN(s) AS23456
+Prefix 2a0c:9a40:8853::/48 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:79::/48 from origin ASN(s) AS23456
+Prefix 2a0a:6044:ae09::/48 from origin ASN(s) AS23456
+Prefix 240a:a180::/32 from origin ASN(s) AS23456
+Prefix 2a0a:6044:ae04::/48 from origin ASN(s) AS23456
+Prefix 2a01:e281:aa00::/40 from origin ASN(s) AS23456
+Prefix 2a0e:b107:270::/48 from origin ASN(s) AS23456
+Prefix 2a06:a005:4b1::/48 from origin ASN(s) AS23456
+Prefix 2a06:a005:4b0::/44 from origin ASN(s) AS23456
+Prefix 2a01:e281:aab4::/48 from origin ASN(s) AS23456
+Prefix 2a01:e281:aab3::/48 from origin ASN(s) AS23456
+Prefix 2a01:e281:aab2::/48 from origin ASN(s) AS23456
+Prefix 2a01:e281:aab1::/48 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:7a::/48 from origin ASN(s) AS23456
+Prefix 2a0f:85c1:267::/48 from origin ASN(s) AS23456
+Prefix 2a0a:d4c0::/29 from origin ASN(s) AS23456
+Prefix 2a0f:85c1:26b::/48 from origin ASN(s) AS23456
+Prefix 2a05:b0c6:5006::/48 from origin ASN(s) AS23456
+Prefix 2a14:c380:270::/44 from origin ASN(s) AS23456
+Prefix 2a06:a005:75a::/48 from origin ASN(s) AS23456
+Prefix 2a0f:85c1:260::/48 from origin ASN(s) AS23456
+Prefix 2800:cb0::/32 from origin ASN(s) AS23456
+Prefix 2a0f:85c1:262::/48 from origin ASN(s) AS23456
+Prefix 2a0f:85c1:261::/48 from origin ASN(s) AS23456
+Prefix 2a0f:b240:200::/48 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:7c::/48 from origin ASN(s) AS23456
+Prefix 2401:fc0::/32 from origin ASN(s) AS23456
+Prefix 2803:13e0::/46 from origin ASN(s) AS23456
+Prefix 2803:9240::/32 from origin ASN(s) AS23456
+Prefix 2803:b450::/32 from origin ASN(s) AS23456
+Prefix 2803:c8c0::/32 from origin ASN(s) AS23456
+Prefix 2803:95a0::/32 from origin ASN(s) AS23456
+Prefix 2803:61c0::/32 from origin ASN(s) AS23456
+Prefix 2803:8a50::/32 from origin ASN(s) AS23456
+Prefix 2803:9680::/32 from origin ASN(s) AS23456
+Prefix 2803:4040::/32 from origin ASN(s) AS23456
+Prefix 2803:9660::/32 from origin ASN(s) AS23456
+Prefix 2803:8b0::/32 from origin ASN(s) AS23456
+Prefix 2803:bb60::/32 from origin ASN(s) AS23456
+Prefix 2602:f975::/42 from origin ASN(s) AS23456
+Prefix 2a0c:b641:b40::/44 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:7d::/48 from origin ASN(s) AS23456
+Prefix 2804:3d58::/32 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:7e::/48 from origin ASN(s) AS23456
+Prefix 38.106.171.0/24 from origin ASN(s) AS23456
+Prefix 2a06:a005:b64::/48 from origin ASN(s) AS23456
+Prefix 103.143.194.0/24 from origin ASN(s) AS23456
+Prefix 203.153.213.0/24 from origin ASN(s) AS23456
+Prefix 103.12.114.0/23 from origin ASN(s) AS23456
+Prefix 103.12.112.0/24 from origin ASN(s) AS23456
+Prefix 203.153.215.0/24 from origin ASN(s) AS23456
+Prefix 2001:df1:9840::/48 from origin ASN(s) AS23456
+Prefix 2a0e:b107:12da::/48 from origin ASN(s) AS23456
+Prefix 2a0e:b107:12df::/48 from origin ASN(s) AS23456
+Prefix 2a12:3fc2:dfcf::/48 from origin ASN(s) AS23456
+Prefix 2a12:cb46:6200::/40 from origin ASN(s) AS23456
+Prefix 2a14:67c3:1689::/48 from origin ASN(s) AS23456
+Prefix 2a0f:1cc5:502::/48 from origin ASN(s) AS23456
+Prefix 2a13:27c0:30::/48 from origin ASN(s) AS23456
+Prefix 2a13:27c0:3f::/48 from origin ASN(s) AS23456
+Prefix 2a14:67c2:a23::/48 from origin ASN(s) AS23456
+Prefix 2a0f:1cc5:1032::/47 from origin ASN(s) AS23456
+Prefix 2a12:cb40:400::/44 from origin ASN(s) AS23456
+Prefix 2406:840:eeb1::/48 from origin ASN(s) AS23456
+Prefix 2a0c:b641:909::/48 from origin ASN(s) AS23456
+Prefix 2406:840:9966::/48 from origin ASN(s) AS23456
+Prefix 2406:840:996c::/48 from origin ASN(s) AS23456
+Prefix 2a0f:1cc5:6422::/48 from origin ASN(s) AS23456
+Prefix 2a0f:1cc5:603::/48 from origin ASN(s) AS23456
+Prefix 2a14:7581:b44::/48 from origin ASN(s) AS23456
+Prefix 2a0f:1cc5:61::/48 from origin ASN(s) AS23456
+Prefix 2a0f:85c1:863::/48 from origin ASN(s) AS23456
+Prefix 2a0f:1cc5:407::/48 from origin ASN(s) AS23456
+Prefix 2a0f:1cc5:2f01::/48 from origin ASN(s) AS23456
+Prefix 2a14:67c3:360::/48 from origin ASN(s) AS23456
+Prefix 2402:8260:8000::/34 from origin ASN(s) AS23456
+Prefix 2a0f:1cc5:6001::/48 from origin ASN(s) AS23456
+Prefix 2a14:67c1:a125::/48 from origin ASN(s) AS23456
+Prefix 2a0f:1cc5:140::/44 from origin ASN(s) AS23456
+Prefix 2a0a:d685:302::/48 from origin ASN(s) AS23456
+Prefix 2a0f:6280:1460::/44 from origin ASN(s) AS23456
+Prefix 2a13:c8c4:f101::/48 from origin ASN(s) AS23456
+Prefix 2a0a:79c7:fdfc::/48 from origin ASN(s) AS23456
+Prefix 2a0f:1cc5:1e02::/48 from origin ASN(s) AS23456
+Prefix 2a0f:1cc5:2040::/44 from origin ASN(s) AS23456
+Prefix 2a14:67c1:70::/48 from origin ASN(s) AS23456
+Prefix 2a14:7dc0:515::/48 from origin ASN(s) AS23456
+Prefix 2a0f:1cc5:10::/46 from origin ASN(s) AS23456
+Prefix 2406:840:eeb2::/48 from origin ASN(s) AS23456
+Prefix 2a0f:1cc5:300::/40 from origin ASN(s) AS23456
+Prefix 2a06:a002:140::/44 from origin ASN(s) AS23456
+Prefix 2a14:7580:ff88::/48 from origin ASN(s) AS23456
+Prefix 2a14:7580:ff87::/48 from origin ASN(s) AS23456
+Prefix 2a14:7580:ff89::/48 from origin ASN(s) AS23456
+Prefix 2a14:7580:ff86::/48 from origin ASN(s) AS23456
+Prefix 2a14:7580:ff8e::/48 from origin ASN(s) AS23456
+Prefix 2a14:7580:ff82::/48 from origin ASN(s) AS23456
+Prefix 2602:f92a:a468::/48 from origin ASN(s) AS23456
+Prefix 2406:840:e600::/44 from origin ASN(s) AS23456
+Prefix 2a14:67c3:172::/48 from origin ASN(s) AS23456
+Prefix 2a13:a5c7:1818::/48 from origin ASN(s) AS23456
+Prefix 2a13:a5c7:18ff::/48 from origin ASN(s) AS23456
+Prefix 2a13:a5c7:1804::/48 from origin ASN(s) AS23456
+Prefix 2a0f:1cc5:3105::/48 from origin ASN(s) AS23456
+Prefix 2a0f:1cc5:3210::/44 from origin ASN(s) AS23456
+Prefix 2a14:67c3:1101::/48 from origin ASN(s) AS23456
+Prefix 2a14:67c3:1100::/48 from origin ASN(s) AS23456
+Prefix 2a0f:1cc5:3203::/48 from origin ASN(s) AS23456
+Prefix 2602:f382::/48 from origin ASN(s) AS23456
+Prefix 2602:f440:851::/48 from origin ASN(s) AS23456
+Prefix 2406:840:9964::/48 from origin ASN(s) AS23456
+Prefix 2406:840:9962::/48 from origin ASN(s) AS23456
+Prefix 2602:f92a:a460::/48 from origin ASN(s) AS23456
+Prefix 2a12:cb41:402::/48 from origin ASN(s) AS23456
+Prefix 2a14:7581:6ff0::/44 from origin ASN(s) AS23456
+Prefix 2a14:7581:6f00::/44 from origin ASN(s) AS23456
+Prefix 2a0f:1cc5:2550::/48 from origin ASN(s) AS23456
+Prefix 2a14:7581:6fa0::/44 from origin ASN(s) AS23456
+Prefix 2602:f86f:58::/48 from origin ASN(s) AS23456
+Prefix 2602:f86f:5d::/48 from origin ASN(s) AS23456
+Prefix 2a14:67c3:ff0::/44 from origin ASN(s) AS23456
+Prefix 2a14:7583:effb::/48 from origin ASN(s) AS23456
+Prefix 2a14:67c1:b202::/48 from origin ASN(s) AS23456
+Prefix 2a14:67c1:b203::/48 from origin ASN(s) AS23456
+Prefix 2a0f:1cc5:f01::/48 from origin ASN(s) AS23456
+Prefix 2a0a:6040:c3d4::/48 from origin ASN(s) AS23456
+Prefix 2a14:7580:ff8b::/48 from origin ASN(s) AS23456
+Prefix 2a14:7580:ff80::/48 from origin ASN(s) AS23456
+Prefix 2a14:7580:ff8f::/48 from origin ASN(s) AS23456
+Prefix 2a14:7580:ff83::/48 from origin ASN(s) AS23456
+Prefix 2a14:7580:ff84::/48 from origin ASN(s) AS23456
+Prefix 2a14:7580:ff8a::/48 from origin ASN(s) AS23456
+Prefix 2a14:7580:ff85::/48 from origin ASN(s) AS23456
+Prefix 2a14:7580:ff81::/48 from origin ASN(s) AS23456
+Prefix 2a14:7580:ff8d::/48 from origin ASN(s) AS23456
+Prefix 2a14:7580:ff8c::/48 from origin ASN(s) AS23456
+Prefix 2a13:a5c7:255f::/48 from origin ASN(s) AS23456
+Prefix 2a0c:9a40:95f7::/48 from origin ASN(s) AS23456
+Prefix 2a07:54c1:2204::/48 from origin ASN(s) AS23456
+Prefix 2a07:54c1:2205::/48 from origin ASN(s) AS23456
+Prefix 2a07:54c1:2203::/48 from origin ASN(s) AS23456
+Prefix 2a0a:6040:fc2::/48 from origin ASN(s) AS23456
+Prefix 2a0f:1cc5:1fc1::/48 from origin ASN(s) AS23456
+Prefix 2a0a:6040:fc0::/48 from origin ASN(s) AS23456
+Prefix 2a0f:1cc5:1fc0::/48 from origin ASN(s) AS23456
+Prefix 2a0a:6040:fc1::/48 from origin ASN(s) AS23456
+Prefix 2a0f:1cc5:1fc2::/48 from origin ASN(s) AS23456
+Prefix 2a0f:1cc5:1fc3::/48 from origin ASN(s) AS23456
+Prefix 2a0a:6040:fc3::/48 from origin ASN(s) AS23456
+Prefix 2a0f:1cc5:2b70::/44 from origin ASN(s) AS23456
+Prefix 2a0f:1cc5:2b71::/48 from origin ASN(s) AS23456
+Prefix 2a0a:6040:baba::/48 from origin ASN(s) AS23456
+Prefix 2a0f:1cc5:3700::/44 from origin ASN(s) AS23456
+Prefix 2406:840:e301::/48 from origin ASN(s) AS23456
+Prefix 2a0f:1cc5:3710::/44 from origin ASN(s) AS23456
+Prefix 2406:840:e302::/48 from origin ASN(s) AS23456
+Prefix 2406:840:e306::/48 from origin ASN(s) AS23456
+Prefix 2406:840:e303::/48 from origin ASN(s) AS23456
+Prefix 2406:840:e304::/48 from origin ASN(s) AS23456
+Prefix 2406:840:e285::/48 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:80::/48 from origin ASN(s) AS23456
+Prefix 2602:f92a:1322::/48 from origin ASN(s) AS23456
+Prefix 2a14:67c1:74::/48 from origin ASN(s) AS23456
+Prefix 2a12:cb41:c10::/48 from origin ASN(s) AS23456
+Prefix 2602:f92a:a462::/48 from origin ASN(s) AS23456
+Prefix 2a0f:1cc5:2060::/44 from origin ASN(s) AS23456
+Prefix 2a0f:1cc5:2050::/44 from origin ASN(s) AS23456
+Prefix 2a14:7583:f303::/48 from origin ASN(s) AS23456
+Prefix 2a10:fa81:1301::/48 from origin ASN(s) AS23456
+Prefix 2a0f:1cc5:450e::/48 from origin ASN(s) AS23456
+Prefix 2a0f:1cc5:4508::/46 from origin ASN(s) AS23456
+Prefix 2a0e:aa07:e285::/48 from origin ASN(s) AS23456
+Prefix 240a:a75d::/32 from origin ASN(s) AS23456
+Prefix 2a14:7dc0:514::/48 from origin ASN(s) AS23456
+Prefix 2a14:7581:9504::/48 from origin ASN(s) AS23456
+Prefix 2a0f:1cc5:1101::/48 from origin ASN(s) AS23456
+Prefix 2a14:67c3:190::/48 from origin ASN(s) AS23456
+Prefix 2a0f:1cc5:81b::/48 from origin ASN(s) AS23456
+Prefix 2a0b:2a06::/48 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:81::/48 from origin ASN(s) AS23456
+Prefix 240a:aa1a::/32 from origin ASN(s) AS23456
+Prefix 240a:a7b1::/32 from origin ASN(s) AS23456
+Prefix 2a0e:8f02:2020::/44 from origin ASN(s) AS23456
+Prefix 2001:678:102c::/48 from origin ASN(s) AS23456
+Prefix 240a:aa76::/32 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:82::/48 from origin ASN(s) AS23456
+Prefix 240a:ab88::/32 from origin ASN(s) AS23456
+Prefix 240a:a3b1::/32 from origin ASN(s) AS23456
+Prefix 240a:a44d::/32 from origin ASN(s) AS23456
+Prefix 240a:a6eb::/32 from origin ASN(s) AS23456
+Prefix 2604:7c40:1::/48 from origin ASN(s) AS23456
+Prefix 240a:ab14::/32 from origin ASN(s) AS23456
+Prefix 240a:a28f::/32 from origin ASN(s) AS23456
+Prefix 102.223.84.0/24 from origin ASN(s) AS23456
+Prefix 102.223.87.0/24 from origin ASN(s) AS23456
+Prefix 102.223.86.0/24 from origin ASN(s) AS23456
+Prefix 240a:a4ee::/32 from origin ASN(s) AS23456
+Prefix 240a:a62f::/32 from origin ASN(s) AS23456
+Prefix 102.223.85.0/24 from origin ASN(s) AS23456
+Prefix 102.223.84.0/22 from origin ASN(s) AS23456
+Prefix 240a:a525::/32 from origin ASN(s) AS23456
+Prefix 240a:aa24::/32 from origin ASN(s) AS23456
+Prefix 240a:a188::/32 from origin ASN(s) AS23456
+Prefix 240a:a292::/32 from origin ASN(s) AS23456
+Prefix 240a:a404::/32 from origin ASN(s) AS23456
+Prefix 2806:426::/32 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:83::/48 from origin ASN(s) AS23456
+Prefix 2a0c:b641:1000::/44 from origin ASN(s) AS23456
+Prefix 240a:a4bf::/32 from origin ASN(s) AS23456
+Prefix 2a13:4c00:2e::/48 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:84::/48 from origin ASN(s) AS23456
+Prefix 2a0e:97c4:a5b3::/48 from origin ASN(s) AS23456
+Prefix 2a0e:97c4:a4fd::/48 from origin ASN(s) AS23456
+Prefix 2a0e:97c4:a41a::/48 from origin ASN(s) AS23456
+Prefix 2a0e:97c4:a695::/48 from origin ASN(s) AS23456
+Prefix 2a06:9801:39c7::/48 from origin ASN(s) AS23456
+Prefix 2a06:9801:39c2::/48 from origin ASN(s) AS23456
+Prefix 2a06:9801:39cd::/48 from origin ASN(s) AS23456
+Prefix 103.80.243.0/24 from origin ASN(s) AS23456
+Prefix 151.242.4.0/24 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:85::/48 from origin ASN(s) AS23456
+Prefix 240a:a688::/32 from origin ASN(s) AS23456
+Prefix 2001:3786:4444::/48 from origin ASN(s) AS23456
+Prefix 2001:3786:3456::/48 from origin ASN(s) AS23456
+Prefix 2a04:9307::/44 from origin ASN(s) AS23456
+Prefix 2001:67c:98::/48 from origin ASN(s) AS23456
+Prefix 2a04:9307::/48 from origin ASN(s) AS23456
+Prefix 2402:5f60:1::/48 from origin ASN(s) AS23456
+Prefix 2402:5f60::/48 from origin ASN(s) AS23456
+Prefix 240a:aa7e::/32 from origin ASN(s) AS23456
+Prefix 2602:f8bf::/40 from origin ASN(s) AS23456
+Prefix 2602:f2dc:93::/48 from origin ASN(s) AS23456
+Prefix 240a:a7ba::/32 from origin ASN(s) AS23456
+Prefix 240a:aac1::/32 from origin ASN(s) AS23456
+Prefix 240a:aa4a::/32 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:86::/48 from origin ASN(s) AS23456
+Prefix 240a:a7ef::/32 from origin ASN(s) AS23456
+Prefix 2a0f:1cc7:ff73::/48 from origin ASN(s) AS23456
+Prefix 2a0f:1cc5:6400::/40 from origin ASN(s) AS23456
+Prefix 2a0f:1cc5:6400::/48 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:87::/48 from origin ASN(s) AS23456
+Prefix 2001:df3:d940::/48 from origin ASN(s) AS23456
+Prefix 2a0f:6284:b::/48 from origin ASN(s) AS23456
+Prefix 2a0f:6284:c::/48 from origin ASN(s) AS23456
+Prefix 2a0e:4001:3042::/48 from origin ASN(s) AS23456
+Prefix 2a0e:4001:3020::/44 from origin ASN(s) AS23456
+Prefix 2a0e:4001:3048::/48 from origin ASN(s) AS23456
+Prefix 2804:5414::/40 from origin ASN(s) AS23456
+Prefix 2804:48ac::/32 from origin ASN(s) AS23456
+Prefix 2803:3250:ea32::/48 from origin ASN(s) AS23456
+Prefix 2a00:7ee0:2000::/36 from origin ASN(s) AS23456
+Prefix 2001:df1:ba40::/48 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:88::/48 from origin ASN(s) AS23456
+Prefix 2a10:a840::/29 from origin ASN(s) AS23456
+Prefix 2a00:7ee0:3000::/36 from origin ASN(s) AS23456
+Prefix 185.141.234.0/24 from origin ASN(s) AS65001
+Prefix 2804:5ac8:c000::/35 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:89::/48 from origin ASN(s) AS23456
+Prefix 2a14:6f42:323::/48 from origin ASN(s) AS23456
+Prefix 2a14:6f44:3989::/48 from origin ASN(s) AS23456
+Prefix 2a14:6f42:4969::/48 from origin ASN(s) AS23456
+Prefix 2a14:6f42::/48 from origin ASN(s) AS23456
+Prefix 2804:26c::/32 from origin ASN(s) AS23456
+Prefix 2a13:4c00:2f::/48 from origin ASN(s) AS23456
+Prefix 2a0c:e304:11::/48 from origin ASN(s) AS23456
+Prefix 2a0c:e304:10::/48 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:8a::/48 from origin ASN(s) AS23456
+Prefix 240a:a5c9::/32 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:8b::/48 from origin ASN(s) AS23456
+Prefix 240a:a436::/32 from origin ASN(s) AS23456
+Prefix 2a14:7580:ffed::/48 from origin ASN(s) AS23456
+Prefix 2a14:7584:c000::/36 from origin ASN(s) AS23456
+Prefix 2001:678:123c::/48 from origin ASN(s) AS23456
+Prefix 2001:df1:b280::/48 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:8c::/48 from origin ASN(s) AS23456
+Prefix 2a0e:b107:17f0::/44 from origin ASN(s) AS23456
+Prefix 2a0a:6040:2800::/40 from origin ASN(s) AS23456
+Prefix 2a0e:b107:1ed0::/44 from origin ASN(s) AS23456
+Prefix 2401:af20:dfc3::/48 from origin ASN(s) AS23456
+Prefix 2401:af20:dfcc::/48 from origin ASN(s) AS23456
+Prefix 2401:af20:dfc8::/48 from origin ASN(s) AS23456
+Prefix 2a0d:2a00:c0::/48 from origin ASN(s) AS23456
+Prefix 2602:f226:6::/48 from origin ASN(s) AS23456
+Prefix 2a12:cb41:b09::/48 from origin ASN(s) AS23456
+Prefix 2a13:a5c7:1609::/48 from origin ASN(s) AS23456
+Prefix 2a07:54c1:2209::/48 from origin ASN(s) AS23456
+Prefix 2602:f382:a0::/48 from origin ASN(s) AS23456
+Prefix 2a0e:b107:1a40::/46 from origin ASN(s) AS23456
+Prefix 2a0a:6040:e544::/48 from origin ASN(s) AS23456
+Prefix 2a0a:6040:c730::/44 from origin ASN(s) AS23456
+Prefix 2a13:a5c7:1607::/48 from origin ASN(s) AS23456
+Prefix 2a07:54c1:2207::/48 from origin ASN(s) AS23456
+Prefix 2a12:cb41:b07::/48 from origin ASN(s) AS23456
+Prefix 2a0c:9a40:95eb::/48 from origin ASN(s) AS23456
+Prefix 2a0c:9a40:95ec::/48 from origin ASN(s) AS23456
+Prefix 2a13:a5c7:2526::/48 from origin ASN(s) AS23456
+Prefix 2602:f92a:a47e::/48 from origin ASN(s) AS23456
+Prefix 2406:840:ee41::/48 from origin ASN(s) AS23456
+Prefix 2406:840:ee40::/48 from origin ASN(s) AS23456
+Prefix 2a0c:9a40:8021::/48 from origin ASN(s) AS23456
+Prefix 2a0a:6040:e900::/40 from origin ASN(s) AS23456
+Prefix 2a0f:1cc5:1f0b::/48 from origin ASN(s) AS23456
+Prefix 2a0a:6040:f0b::/48 from origin ASN(s) AS23456
+Prefix 2a14:67c1:b599::/48 from origin ASN(s) AS23456
+Prefix 2a0a:6040:ad00::/40 from origin ASN(s) AS23456
+Prefix 2001:df1:4580::/48 from origin ASN(s) AS23456
+Prefix 2a0a:6040:c710::/44 from origin ASN(s) AS23456
+Prefix 2a0a:6040:c700::/44 from origin ASN(s) AS23456
+Prefix 2a0f:1cc5:2080::/44 from origin ASN(s) AS23456
+Prefix 2602:f440:1c1::/48 from origin ASN(s) AS23456
+Prefix 2a0f:1cc5:26a0::/43 from origin ASN(s) AS23456
+Prefix 2a0f:1cc5:26b0::/44 from origin ASN(s) AS23456
+Prefix 2a0a:6040:e310::/48 from origin ASN(s) AS23456
+Prefix 2a0a:6040:3571::/48 from origin ASN(s) AS23456
+Prefix 2a0a:6040:c344::/48 from origin ASN(s) AS23456
+Prefix 2a14:7583:fc44::/48 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:8d::/48 from origin ASN(s) AS23456
+Prefix 2804:5148::/32 from origin ASN(s) AS23456
+Prefix 2a0f:85c1:8f3::/48 from origin ASN(s) AS23456
+Prefix 2a06:9801:1a00::/40 from origin ASN(s) AS23456
+Prefix 131.229.189.0/24 from origin ASN(s) AS23456
+Prefix 131.229.149.0/24 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:8e::/48 from origin ASN(s) AS23456
+Prefix 2401:5a0:ff04::/48 from origin ASN(s) AS23456
+Prefix 2a0d:2587:7f82::/48 from origin ASN(s) AS23456
+Prefix 2a0a:6040:c7a0::/48 from origin ASN(s) AS23456
+Prefix 2a14:7583:ef54::/48 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:8f::/48 from origin ASN(s) AS23456
+Prefix 2001:df2:eac0::/48 from origin ASN(s) AS23456
+Prefix 103.189.1.0/24 from origin ASN(s) AS23456
+Prefix 103.189.0.0/24 from origin ASN(s) AS23456
+Prefix 2a0a:6040:b770::/44 from origin ASN(s) AS23456
+Prefix 2a0f:ca81:133d::/48 from origin ASN(s) AS23456
+Prefix 2a14:1ec7:f30b::/48 from origin ASN(s) AS23456
+Prefix 2a0d:3dc1:27::/48 from origin ASN(s) AS23456
+Prefix 240a:a3d1::/32 from origin ASN(s) AS23456
+Prefix 240a:a6da::/32 from origin ASN(s) AS23456
+Prefix 2402:1c80:c100::/40 from origin ASN(s) AS23456
+Prefix 2804:2824:9100::/48 from origin ASN(s) AS23456
+Prefix 2804:2824::/32 from origin ASN(s) AS23456
+Prefix 2804:2824:9000::/48 from origin ASN(s) AS23456
+Prefix 2804:39f0:f100::/40 from origin ASN(s) AS23456
+Prefix 2804:5228::/32 from origin ASN(s) AS23456
+Prefix 2804:3e94::/32 from origin ASN(s) AS23456
+Prefix 2804:4c04::/32 from origin ASN(s) AS23456
+Prefix 2804:4f3c:e540::/42 from origin ASN(s) AS23456
+Prefix 2804:445c:8078::/45 from origin ASN(s) AS23456
+Prefix 102.0.104.0/24 from origin ASN(s) AS65995
+Prefix 102.66.213.0/24 from origin ASN(s) AS65591
+Prefix 195.12.125.0/24 from origin ASN(s) AS65001
+Prefix 2001:5c8:f7f9::/48 from origin ASN(s) AS4200001401
+Prefix 2400:b340:1202::/48 from origin ASN(s) AS65660
+Prefix 194.68.235.0/24 from origin ASN(s) AS65525
+Prefix 2801:17:2800::/48 from origin ASN(s) AS65650
+Prefix 2001:678:b60::/48 from origin ASN(s) AS65020
+Prefix 2a0c:a641::/32 from origin ASN(s) AS65540
+Prefix 189.28.156.0/23 from origin ASN(s) AS65400
+Prefix 189.28.150.0/23 from origin ASN(s) AS65400
+Prefix 186.228.78.8/29 from origin ASN(s) AS65537
+Prefix 181.79.39.192/27 from origin ASN(s) AS65874
+Prefix 2804:2590:7f99::/48 from origin ASN(s) AS65516
+Prefix 2804:1420:c031::/48 from origin ASN(s) AS65352
+Prefix 2804:2e58:1000::/36 from origin ASN(s) AS65500
+Prefix 143.9.3.0/24 from origin ASN(s) AS64683
+Prefix 143.9.6.0/24 from origin ASN(s) AS64683
+Prefix 143.9.7.0/24 from origin ASN(s) AS64683
+Prefix 143.9.15.0/24 from origin ASN(s) AS64683
+Prefix 113.19.83.0/24 from origin ASN(s) AS65504
+Prefix 143.9.21.0/24 from origin ASN(s) AS64681
+Prefix 161.49.74.0/24 from origin ASN(s) AS65002
+Prefix 161.49.75.0/24 from origin ASN(s) AS65002
+Prefix 185.34.154.61/32 from origin ASN(s) AS65001
+Prefix 185.42.78.237/32 from origin ASN(s) AS65001
+Prefix 185.42.77.184/32 from origin ASN(s) AS65001
+Prefix 156.44.33.0/24 from origin ASN(s) AS64722
+Prefix 64.203.164.0/24 from origin ASN(s) AS65118
+Prefix 64.127.1.0/24 from origin ASN(s) AS65118
+Prefix 176.235.109.0/24 from origin ASN(s) AS64700
+Prefix 2402:3ea0:fffc::/48 from origin ASN(s) AS65539
+Prefix 2402:3ea0:fffb::/48 from origin ASN(s) AS65539
+Prefix 2402:3ea0:fff9::/48 from origin ASN(s) AS65539
+Prefix 2402:9f40:1::/48 from origin ASN(s) AS65540
+Prefix 103.245.0.0/24 from origin ASN(s) AS64514
+Prefix 185.34.153.31/32 from origin ASN(s) AS65001
+Prefix 185.34.153.122/32 from origin ASN(s) AS65001
+Prefix 185.34.154.139/32 from origin ASN(s) AS65001
+Prefix 212.154.211.0/24 from origin ASN(s) AS65511
+Prefix 103.88.139.0/24 from origin ASN(s) AS64513
+Prefix 194.0.90.0/24 from origin ASN(s) AS65500
+Prefix 92.44.72.0/24 from origin ASN(s) AS65158
+Prefix 92.44.73.0/24 from origin ASN(s) AS65158
+Prefix 213.74.40.0/24 from origin ASN(s) AS4276225035
+Prefix 92.44.74.0/24 from origin ASN(s) AS65161
+Prefix 92.44.75.0/24 from origin ASN(s) AS65161
+Prefix 202.80.39.0/24 from origin ASN(s) AS66500
+Prefix 91.216.29.0/24 from origin ASN(s) AS64944
+
+Bogon prefixes with most origin ASNs per prefix: 41 bogon prefix(es) had 1 origin ASNs.
+Prefix 192.88.99.0/24 from origin ASN(s) AS6939 (HURRICANE)
+Prefix 2002::/16 from origin ASN(s) AS6939 (HURRICANE)
+Prefix 198.18.30.0/24 from origin ASN(s) AS61623 (Vellon Servicos de Comunicacao Mult e Digitais)
+Prefix 172.16.114.188/30 from origin ASN(s) AS28624 (PROVEDORA CMA INTERNET LTDA)
+Prefix 172.16.114.192/30 from origin ASN(s) AS28624 (PROVEDORA CMA INTERNET LTDA)
+Prefix 172.16.112.20/30 from origin ASN(s) AS28624 (PROVEDORA CMA INTERNET LTDA)
+Prefix 172.16.106.34/32 from origin ASN(s) AS28624 (PROVEDORA CMA INTERNET LTDA)
+Prefix 172.16.106.128/32 from origin ASN(s) AS28624 (PROVEDORA CMA INTERNET LTDA)
+Prefix 172.16.105.152/30 from origin ASN(s) AS28624 (PROVEDORA CMA INTERNET LTDA)
+Prefix 172.16.105.160/30 from origin ASN(s) AS28624 (PROVEDORA CMA INTERNET LTDA)
+Prefix 172.16.105.168/30 from origin ASN(s) AS28624 (PROVEDORA CMA INTERNET LTDA)
+Prefix 172.16.105.220/30 from origin ASN(s) AS28624 (PROVEDORA CMA INTERNET LTDA)
+Prefix 172.16.106.18/32 from origin ASN(s) AS28624 (PROVEDORA CMA INTERNET LTDA)
+Prefix 172.16.106.19/32 from origin ASN(s) AS28624 (PROVEDORA CMA INTERNET LTDA)
+Prefix 172.16.106.32/32 from origin ASN(s) AS28624 (PROVEDORA CMA INTERNET LTDA)
+Prefix 172.16.106.57/32 from origin ASN(s) AS28624 (PROVEDORA CMA INTERNET LTDA)
+Prefix 172.16.108.68/30 from origin ASN(s) AS28624 (PROVEDORA CMA INTERNET LTDA)
+Prefix 172.16.108.84/30 from origin ASN(s) AS28624 (PROVEDORA CMA INTERNET LTDA)
+Prefix 172.16.108.96/30 from origin ASN(s) AS28624 (PROVEDORA CMA INTERNET LTDA)
+Prefix 172.16.109.136/30 from origin ASN(s) AS28624 (PROVEDORA CMA INTERNET LTDA)
+Prefix 172.16.109.144/30 from origin ASN(s) AS28624 (PROVEDORA CMA INTERNET LTDA)
+Prefix 172.16.109.160/30 from origin ASN(s) AS28624 (PROVEDORA CMA INTERNET LTDA)
+Prefix 172.16.112.52/30 from origin ASN(s) AS28624 (PROVEDORA CMA INTERNET LTDA)
+Prefix 172.16.112.148/30 from origin ASN(s) AS28624 (PROVEDORA CMA INTERNET LTDA)
+Prefix 172.16.112.180/30 from origin ASN(s) AS28624 (PROVEDORA CMA INTERNET LTDA)
+Prefix 172.16.112.200/30 from origin ASN(s) AS28624 (PROVEDORA CMA INTERNET LTDA)
+Prefix 172.16.113.12/30 from origin ASN(s) AS28624 (PROVEDORA CMA INTERNET LTDA)
+Prefix 172.16.113.116/30 from origin ASN(s) AS28624 (PROVEDORA CMA INTERNET LTDA)
+Prefix 172.16.113.120/30 from origin ASN(s) AS28624 (PROVEDORA CMA INTERNET LTDA)
+Prefix 172.16.113.124/30 from origin ASN(s) AS28624 (PROVEDORA CMA INTERNET LTDA)
+Prefix 172.16.113.148/30 from origin ASN(s) AS28624 (PROVEDORA CMA INTERNET LTDA)
+Prefix 172.16.113.176/30 from origin ASN(s) AS28624 (PROVEDORA CMA INTERNET LTDA)
+Prefix 172.16.115.28/30 from origin ASN(s) AS28624 (PROVEDORA CMA INTERNET LTDA)
+Prefix 172.16.115.112/30 from origin ASN(s) AS28624 (PROVEDORA CMA INTERNET LTDA)
+Prefix 172.16.115.160/30 from origin ASN(s) AS28624 (PROVEDORA CMA INTERNET LTDA)
+Prefix 172.16.113.24/30 from origin ASN(s) AS28624 (PROVEDORA CMA INTERNET LTDA)
+Prefix 100.127.205.2/32 from origin ASN(s) AS26118 (MINISTERIO PUBLICO DA UNIAO)
+Prefix 172.16.104.120/30 from origin ASN(s) AS28615 (Televisao Cidade S/A)
+Prefix 172.16.112.168/30 from origin ASN(s) AS28615 (Televisao Cidade S/A)
+Prefix 172.16.113.56/30 from origin ASN(s) AS28615 (Televisao Cidade S/A)
+Prefix 100.123.81.0/24 from origin ASN(s) AS45730 (LINTASARTA-AS-ID)
+
+ASNs originating the most bogons ASNs: 1 ASN(s) are originating 5 bogon ASNs.
+AS34984 (TELLCOM-AS) is originating 5 bogon ASNs: 64944 64700 65161 4276225035 65158
+
+Prefixes with the highest MED: 1 prefix(es) had a MED of 16712766.
+Prefix 192.55.104.0/24 via peer AS26162 (N�cleo de Inf. e Coord. do Ponto BR - NIC.BR) from origin ASN(s) AS63180 (MTESC).
+
+Longest AS path: 8 prefix(es) had an AS path length of 255 ASNs.
+Prefix 185.156.100.0/22 via peer AS328840 (ST-Digital-AS) from origin ASN(s) AS205624 (telecoandaluzas). AS Path length 255: AS328840 AS327727 AS174 AS35699 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624.
+Prefix 37.156.188.0/23 via peer AS328840 (ST-Digital-AS) from origin ASN(s) AS205624 (telecoandaluzas). AS Path length 255: AS328840 AS327727 AS174 AS35699 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624.
+Prefix 185.211.68.0/22 via peer AS328840 (ST-Digital-AS) from origin ASN(s) AS205624 (telecoandaluzas). AS Path length 255: AS328840 AS327727 AS174 AS35699 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624.
+Prefix 94.176.176.0/22 via peer AS328840 (ST-Digital-AS) from origin ASN(s) AS205624 (telecoandaluzas). AS Path length 255: AS328840 AS327727 AS174 AS35699 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624.
+Prefix 37.156.188.0/23 via peer AS49432 (SCHALLERT-AS) from origin ASN(s) AS205624 (telecoandaluzas). AS Path length 255: AS49432 AS215510 AS31543 AS174 AS35699 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624.
+Prefix 94.176.176.0/22 via peer AS49432 (SCHALLERT-AS) from origin ASN(s) AS205624 (telecoandaluzas). AS Path length 255: AS49432 AS215510 AS31543 AS174 AS35699 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624.
+Prefix 185.156.100.0/22 via peer AS49432 (SCHALLERT-AS) from origin ASN(s) AS205624 (telecoandaluzas). AS Path length 255: AS49432 AS215510 AS31543 AS174 AS35699 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624.
+Prefix 185.211.68.0/22 via peer AS49432 (SCHALLERT-AS) from origin ASN(s) AS205624 (telecoandaluzas). AS Path length 255: AS49432 AS215510 AS31543 AS174 AS35699 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624 AS205624.
+
+Longest community set: 1 prefix(es) had a community set length of 444 communities.
+Prefix 45.229.139.0/24 via peer AS51184 (FONIRA) from origin ASN(s) AS267128 (Speednet Telecom). Commnuity set length 444: 999:1019 999:1039 999:1049 999:1059 999:3019 999:3029 999:3039 999:3049 999:3059 999:3069 1031:5 1031:1029 1031:1031 1031:1049 1031:2009 1031:2019 1031:2039 1031:3009 1031:3038 1031:3039 1031:3049 1031:3059 1031:4050 1031:4209 1031:4269 1031:4279 1031:4400 1031:4700 1031:6045 1031:7039 3333:1019 3333:1029 3333:1039 3333:1049 3333:1059 3333:2019 3333:2029 3333:2039 3333:2049 3333:3019 3333:3029 3333:3039 3333:3049 3333:3059 3333:3069 3356:1019 3356:1029 3356:1039 3356:1049 3356:1059 3356:2019 3356:2029 3356:2039 3356:2049 3356:2059 3356:3019 3356:3029 3356:3039 3356:3049 3356:3059 3356:3069 3356:3079 3356:3089 3356:3099 6453:1019 6453:1029 6453:1039 6453:1049 6453:1059 6453:2019 6453:2029 6453:2039 6453:2049 6453:2059 6453:3019 6453:3029 6453:3039 6453:3049 6453:3059 6453:3069 6453:3079 6453:3089 6453:3099 6453:30109 6453:30119 6453:30129 6453:30139 6453:30149 6453:30159 6461:1019 6461:1029 6461:1039 6461:1049 6461:1059 6461:2019 6461:2029 6461:2039 6461:2049 6461:2059 6461:3019 6461:3029 6461:3039 6461:3049 6461:3059 6461:3069 6461:3079 6461:3089 6461:3099 6461:30109 6461:30119 6461:30129 6461:30139 6461:30149 6461:30159 6507:1019 6507:1029 6507:1039 6507:1049 6507:1059 6507:2019 6507:2029 6507:2039 6507:2049 6507:3019 6507:3029 6507:3039 6507:3049 6507:3059 6507:3069 6777:2019 6939:1019 6939:1029 6939:1039 6939:1049 6939:1059 6939:2019 6939:2029 6939:2039 6939:2049 6939:2059 6939:3019 6939:3029 6939:3039 6939:3049 6939:3059 6939:3069 6939:3079 6939:3089 6939:3099 6939:30109 6939:30119 6939:30129 6939:30139 6939:30149 6939:30159 10429:1019 10429:1029 10429:1039 10429:1049 10429:1059 10429:2019 10429:2029 10429:2039 10429:2049 10429:2059 10429:3019 10429:3029 10429:3039 10429:3049 10429:3059 10429:3069 10429:3079 10429:3089 10429:3099 10429:30109 10429:30119 10429:30129 10429:30139 10429:30149 10429:30159 13335:1019 13335:1029 13335:1039 13335:1049 13335:1059 13335:2019 13335:2029 13335:2039 13335:2049 13335:3019 13335:3029 13335:3039 13335:3049 13335:3059 13335:3069 15169:1019 15169:1029 15169:1039 15169:1049 15169:1059 15169:2019 15169:2029 15169:2039 15169:2049 15169:2059 15169:3019 15169:3029 15169:3039 15169:3049 15169:3059 15169:3069 15169:3079 15169:3089 15169:3099 16276:1019 16276:1029 16276:1039 16276:1049 16276:1059 16276:2019 16276:2029 16276:2039 16276:2049 16276:2059 16276:3019 16276:3029 16276:3039 16276:3049 16276:3059 16276:3069 16735:1019 16735:1039 16735:1049 16735:1059 16735:3019 16735:3029 16735:3039 16735:3049 16735:3059 16735:3069 20940:1019 20940:1029 20940:1039 20940:1049 20940:1059 20940:2019 20940:2029 20940:2039 20940:2049 20940:2059 20940:3019 20940:3029 20940:3039 20940:3049 20940:3059 20940:3069 20940:3079 20940:3089 20940:3099 21859:1019 21859:1029 21859:1039 21859:1049 21859:1059 21859:2019 21859:2029 21859:2039 21859:2049 21859:3019 21859:3029 21859:3039 21859:3049 21859:3059 21859:3069 22356:1019 22356:1029 22356:1039 22356:1049 22356:1059 22356:2019 22356:2029 22356:2039 22356:2049 22356:2059 22356:3019 22356:3029 22356:3039 22356:3049 22356:3059 22356:3069 22356:3079 22356:3089 22356:3099 22697:1019 22697:1029 22697:1039 22697:1049 22697:1059 22697:2019 22697:2029 22697:2039 22697:2049 22697:2059 22697:3019 22697:3029 22697:3039 22697:3049 22697:3059 22697:3069 22697:3079 22697:3089 22697:3099 22697:30109 22697:30119 22697:30129 22697:30139 22697:30149 22697:30159 23344:1019 23344:1029 23344:1039 23344:1049 23344:1059 23344:2019 23344:2029 23344:2039 23344:2049 23344:3019 23344:3029 23344:3039 23344:3049 23344:3059 23344:3069 24115:1039 24115:3019 24940:1019 24940:1029 24940:1039 24940:1049 24940:1059 24940:2019 24940:2029 24940:2039 24940:2049 24940:2059 24940:3019 24940:3029 24940:3039 24940:3049 24940:3059 24940:3069 24940:3079 24940:3089 24940:3099 26162:301 26162:302 26162:303 26162:306 26162:3019 26162:3029 26162:3039 26162:3069 26162:3099 26162:3130 26162:3150 26162:3189 28165:1019 28165:1029 28165:1039 28165:1049 28165:1059 28165:2019 28165:2029 28165:2039 28165:2049 28165:3019 28165:3029 28165:3039 28165:3049 28165:3059 28165:3069 28186:1019 28186:1029 28186:1039 28186:1049 28186:1059 28186:2019 28186:2029 28186:2039 28186:2049 28186:3019 28186:3029 28186:3039 28186:3049 28186:3059 28186:3069 28604:3019 28604:3029 28604:3039 28604:3059 28604:3069 33891:33893 33891:33904 33891:40101 47692:30000 47692:30140 50263:2019 51184:200 52320:3019 52320:3029 52320:3039 52320:3049 52320:3059 52320:3069 53991:1019 53991:1029 53991:1039 53991:1049 53991:1059 53991:2019 53991:2029 53991:2039 53991:2049 53991:3019 53991:3029 53991:3039 53991:3049 53991:3059 53991:3069 54113:1019 54113:1029 54113:1039 54113:1049 54113:1059 54113:2019 54113:2029 54113:2039 54113:2049 54113:3019 54113:3029 54113:3039 54113:3049 54113:3059 54113:3069.
+
+Abnormally large/small prefixes with most origin ASNs per prefix: 1 large/small prefix(es) had 3 origin ASNs.
+Prefix 80.66.81.56/32 from origin ASN(s) AS35598 (INETCOM) AS62255 (BEMYLINK) AS207957 (ServHost-AS)
+
+Most BGP advertisements per prefix: 1 prefix(es) had 3815821 advertisements.
+Prefix(es): 85.202.98.0/24
+
+Most BGP updates per prefix: 1 prefix(es) had 3852353 updates.
+Prefix(es): 85.202.98.0/24
+
+Most BGP withdraws per prefix: 1 prefix(es) had 117447 withdraws.
+Prefix(es): 89.174.228.0/24
+
+Most BGP advertisements per origin ASN: 1 origin ASN(s) sent 3771123 advertisements.
+Origin ASN(s): AS44692 (DOMTEL-PL-AS)
+
+Most BGP advertisements per peer ASN: 1 peer ASN(s) sent 23500709 advertisements.
+Peer ASN(s): AS211509 (RUDAKI-AS)
+
+Most BGP updates per peer ASN: 1 peer ASN(s) sent 24394806 updates.
+Peer ASN(s): AS211509 (RUDAKI-AS)
+
+Most BGP withdraws per peer ASN: 1 peer ASN(s) sent 6747813 withdraws.
+Peer ASN(s): AS211509 (RUDAKI-AS)
+
+Most origin ASNs per prefix: 1 prefix(es) had 6 origin ASNs.
+Prefix 2a0f:9400:6110::/48 from origin ASN(s) AS199310 (QFLink-AS) AS51087 (BLING-AS) AS198304 AS200936 (GUO-AS) AS207529 (NyanLoliNetwork) AS204211 (LOCYAN-NETWORK-AS)
+
+Most unknown attributes per prefix: 145 prefix(es) had 1 unknown attribute(s).
+Prefix 198.17.60.0/24 from origin ASN(s) AS11720 (IBCP) has attribute(s) {21}
+Prefix 198.17.61.0/24 from origin ASN(s) AS11720 (IBCP) has attribute(s) {21}
+Prefix 134.89.0.0/16 from origin ASN(s) AS14706 (MBARI-MAIN) has attribute(s) {21}
+Prefix 204.114.8.0/24 from origin ASN(s) AS15205 (NCPDAS) has attribute(s) {21}
+Prefix 147.143.0.0/16 from origin ASN(s) AS786 (JANET) has attribute(s) {20}
+Prefix 147.133.116.0/23 from origin ASN(s) AS33632 (MSU-EAGLE) has attribute(s) {21}
+Prefix 192.88.9.0/24 from origin ASN(s) AS786 (JANET) has attribute(s) {20}
+Prefix 144.124.0.0/17 from origin ASN(s) AS786 (JANET) has attribute(s) {20}
+Prefix 216.213.29.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 23.157.192.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 24.235.12.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 24.235.13.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 52.124.18.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 52.124.19.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 52.128.31.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 66.84.90.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 66.84.93.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 66.84.95.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 66.146.232.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 66.146.233.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 66.146.234.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 66.146.235.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 66.146.236.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 66.146.238.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 67.218.4.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 67.218.5.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 68.234.40.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 68.234.41.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 68.234.43.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 68.234.44.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 68.234.46.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 68.234.47.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 98.158.233.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 107.149.42.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 139.180.3.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 139.180.4.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 139.180.5.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 139.180.6.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 139.180.7.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 139.180.224.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 139.180.225.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 139.180.227.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 139.180.228.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 139.180.229.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 139.180.230.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 139.180.231.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 141.164.80.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 141.164.82.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 141.164.84.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 141.164.86.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 141.164.87.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 141.164.94.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 142.147.108.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 142.147.110.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 142.147.111.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 147.92.52.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 147.92.53.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 147.92.54.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 147.92.55.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 148.59.184.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 148.59.185.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 149.20.242.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 149.20.246.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 149.20.247.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 150.241.251.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 152.44.106.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 152.44.107.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 152.44.108.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 152.44.110.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 152.44.111.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 162.244.149.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 162.244.150.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 162.244.151.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 167.160.76.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 168.91.11.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 168.91.12.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 168.91.13.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 168.91.14.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 168.91.15.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 168.245.143.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 172.96.89.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 172.252.232.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 192.171.86.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 199.182.115.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 209.59.228.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 209.59.229.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 209.59.231.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 216.213.24.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 158.62.210.0/24 from origin ASN(s) AS397630 (AS-BLAZINGSEO) has attribute(s) {39}
+Prefix 72.14.93.0/24 from origin ASN(s) AS397630 (AS-BLAZINGSEO) has attribute(s) {39}
+Prefix 141.164.85.0/24 from origin ASN(s) AS397630 (AS-BLAZINGSEO) has attribute(s) {39}
+Prefix 147.53.120.0/24 from origin ASN(s) AS397630 (AS-BLAZINGSEO) has attribute(s) {39}
+Prefix 147.53.127.0/24 from origin ASN(s) AS397630 (AS-BLAZINGSEO) has attribute(s) {39}
+Prefix 158.62.209.0/24 from origin ASN(s) AS397630 (AS-BLAZINGSEO) has attribute(s) {39}
+Prefix 69.22.175.0/24 from origin ASN(s) AS40475 (APPLIEDOPS) has attribute(s) {39}
+Prefix 208.89.64.0/24 from origin ASN(s) AS22886 (ICI-ATL) has attribute(s) {39}
+Prefix 208.86.148.0/24 from origin ASN(s) AS22886 (ICI-ATL) has attribute(s) {39}
+Prefix 66.186.33.0/24 from origin ASN(s) AS4213 has attribute(s) {39}
+Prefix 184.164.217.0/24 from origin ASN(s) AS35908 has attribute(s) {39}
+Prefix 66.186.58.0/24 from origin ASN(s) AS35908 has attribute(s) {39}
+Prefix 74.222.136.0/24 from origin ASN(s) AS35908 has attribute(s) {39}
+Prefix 74.222.145.0/24 from origin ASN(s) AS35908 has attribute(s) {39}
+Prefix 74.222.146.0/24 from origin ASN(s) AS35908 has attribute(s) {39}
+Prefix 97.64.97.0/24 from origin ASN(s) AS35908 has attribute(s) {39}
+Prefix 107.6.234.0/23 from origin ASN(s) AS35908 has attribute(s) {39}
+Prefix 107.6.236.0/22 from origin ASN(s) AS35908 has attribute(s) {39}
+Prefix 66.186.53.0/24 from origin ASN(s) AS4213 has attribute(s) {39}
+Prefix 66.172.48.0/24 from origin ASN(s) AS4213 has attribute(s) {39}
+Prefix 66.172.49.0/24 from origin ASN(s) AS4213 has attribute(s) {39}
+Prefix 66.186.52.0/24 from origin ASN(s) AS4213 has attribute(s) {39}
+Prefix 17.76.94.0/23 from origin ASN(s) AS714 (APPLE-ENGINEERING) has attribute(s) {21}
+Prefix 66.172.63.0/24 from origin ASN(s) AS4213 has attribute(s) {39}
+Prefix 216.213.31.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 192.55.128.0/24 from origin ASN(s) AS393553 (MINERVANETWORKS-US-CA-ALV-HEADQUARTERS) has attribute(s) {39}
+Prefix 184.164.221.0/24 from origin ASN(s) AS35908 has attribute(s) {39}
+Prefix 43.252.122.0/23 from origin ASN(s) AS35908 has attribute(s) {39}
+Prefix 67.43.152.0/22 from origin ASN(s) AS35908 has attribute(s) {39}
+Prefix 67.43.156.0/23 from origin ASN(s) AS35908 has attribute(s) {39}
+Prefix 74.222.132.0/24 from origin ASN(s) AS35908 has attribute(s) {39}
+Prefix 103.233.80.0/24 from origin ASN(s) AS35908 has attribute(s) {39}
+Prefix 184.75.190.0/23 from origin ASN(s) AS35908 has attribute(s) {39}
+Prefix 184.75.176.0/23 from origin ASN(s) AS35908 has attribute(s) {39}
+Prefix 184.75.178.0/23 from origin ASN(s) AS35908 has attribute(s) {39}
+Prefix 162.254.15.0/24 from origin ASN(s) AS18898 (VESTA-CORP) has attribute(s) {39}
+Prefix 74.122.30.0/24 from origin ASN(s) AS18898 (VESTA-CORP) has attribute(s) {39}
+Prefix 162.254.14.0/24 from origin ASN(s) AS18898 (VESTA-CORP) has attribute(s) {39}
+Prefix 181.215.219.0/24 from origin ASN(s) AS54252 (SP-NYJ) has attribute(s) {39}
+Prefix 216.213.30.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 142.147.105.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 152.44.96.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 168.91.43.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 172.96.86.0/24 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 216.41.232.0/22 from origin ASN(s) AS64267 (AS-SPRIOUS) has attribute(s) {39}
+Prefix 107.6.248.0/23 from origin ASN(s) AS4213 has attribute(s) {39}
+Prefix 66.201.40.0/23 from origin ASN(s) AS4213 has attribute(s) {39}
+Prefix 107.6.247.0/24 from origin ASN(s) AS4213 has attribute(s) {39}
+Prefix 66.186.34.0/24 from origin ASN(s) AS4213 has attribute(s) {39}
+Prefix 76.8.27.0/24 from origin ASN(s) AS62675 (KN-PLANO) has attribute(s) {39}
+Prefix 212.56.54.0/24 from origin ASN(s) AS4213 has attribute(s) {39}
+Prefix 181.117.16.0/24 from origin ASN(s) AS11664 (Techtel LMDS Comunicaciones Interactivas S.A.) has attribute(s) {20}
+Prefix 181.117.17.0/24 from origin ASN(s) AS11664 (Techtel LMDS Comunicaciones Interactivas S.A.) has attribute(s) {20}
+Prefix 209.131.72.0/21 from origin ASN(s) AS4213 has attribute(s) {39}
+Prefix 66.186.51.0/24 from origin ASN(s) AS4213 has attribute(s) {39}
+Prefix 66.172.44.0/23 from origin ASN(s) AS4213 has attribute(s) {39}
+Prefix 162.223.60.0/22 from origin ASN(s) AS33673 (NE-AS1) has attribute(s) {39}
+
+Prefixes with most unregistered origin ASNs per prefix: 3 prefix(es) had 2 unregistered origin ASNs.
+Prefix 179.254.81.0/24 from origin ASN(s) AS219123 AS219297
+Prefix 193.38.45.0/24 from origin ASN(s) AS219459 AS217916
+Prefix 82.47.159.0/24 from origin ASN(s) AS219252 AS218633
+
